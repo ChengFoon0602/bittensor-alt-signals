@@ -1,17 +1,20 @@
-"""端到端 Demo：拉链上数据 → PIT 落盘 → 因子化 → 抗同质化评分。
+"""端到端 Demo：拉取 → PIT 落盘 → 因子化 → 抗同质化评分 → WF 回测 → Dashboard。
 
-SN13 端点 464 期间自动跳过社媒信号；恢复后设置 MC_API 即可纳入。
-用法：PYTHONPATH=. python demo.py --netuid 13 --days 30
+一键跑通从零到出图。SN13 端点 464 期间自动跳过社媒信号；恢复后设置 MC_API 即可纳入。
+用法：PYTHONPATH=. python demo.py --netuid 13 --days 60
 """
 import argparse
 import json
 from collections import defaultdict
+from pathlib import Path
 
 import numpy as np
 
 from adapters import taoswap
 from pit_store import write, read, audit
 from validation.diversity import score
+from validation.walkforward import prepare_dataset, run
+from dashboard.build import build_html
 
 
 def build_daily_returns(rows: list[dict], netuid: int) -> dict[int, float]:
@@ -52,7 +55,16 @@ def main(netuid: int, days: int) -> None:
     except Exception as e:
         print(f"[3/4] SN13 跳过: {e}")
 
-    print("[4/4] 同 WF 下的净值对照与 dashboard 待 D6/D7 接入")
+    print(f"[3/4] WF 回测 + Dashboard:")
+    factors, target, ts = prepare_dataset(netuid, days)
+    result = run(factors, target, ts)
+    m = result["metrics"]
+    print(f"      策略 {m['strategy']['total_return']:+.2%} vs 基线 {m['baseline']['total_return']:+.2%} "
+          f"({len(result['test_dates'])} 测试日, {m['trades']} 次换仓, {m['cost_bps']}bps)")
+    out = Path("dashboard/report.html")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(build_html(result, netuid), encoding="utf-8")
+    print(f"      Dashboard: {out.resolve()}")
 
 
 if __name__ == "__main__":
