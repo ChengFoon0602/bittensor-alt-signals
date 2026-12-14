@@ -26,6 +26,9 @@ validation/
 dashboard/
   build.py        # 生成自包含 HTML（内嵌 JSON + Canvas，零 CDN）
   report.html     # 实测产物：策略 +2.56% vs 基线 -17.61%（54 测试日）
+docs/
+  demo-recording-script.md  # 3 分钟录屏分镜
+  pitch.html                # 10 页 Pitch deck（自包含，零依赖）
 data/factors/       # 落盘 jsonl（gitignore 大文件）
 ```
 
@@ -38,7 +41,7 @@ PYTHONPATH=. python dashboard/build.py --netuid 13 --days 60 --out dashboard/rep
 export MC_API=<your-key>
 ```
 
-`demo.py` 一条命令跑通全链（拉取 → PIT 落盘 → 抗同质化评分 → SN13 降级 → WF 回测 → Dashboard 生成）。录屏分镜见 `docs/demo-recording-script.md`。
+`demo.py` 一条命令跑通全链（拉取 → PIT 落盘 → 抗同质化评分 → SN13 降级 → WF 回测 → Dashboard 生成）。录屏分镜见 `docs/demo-recording-script.md`，10 页 Pitch deck 见 `docs/pitch.html`（浏览器打开，←/→ 或 1–10 翻页）。
 ```
 
 输出示例（实测 2026-12-14）：落盘 278 条 chain_data、抗同质化评分从 9 个因子里选出

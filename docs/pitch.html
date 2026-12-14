@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>Bittensor Alt-Signals — Pitch</title>
+<style>
+  :root{
+    --bg:#0d1117; --fg:#e6edf3; --dim:#8b949e; --line:#30363d;
+    --acc:#2f81f7; --acc2:#3fb950; --warn:#d29922; --red:#f85149;
+    --mono:ui-monospace,SFMono-Regular,"SF Mono",Consolas,monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%;background:var(--bg);color:var(--fg);
+    font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+  .deck{position:relative;width:100vw;height:100vh;overflow:hidden}
+  .slide{position:absolute;inset:0;display:none;flex-direction:column;
+    justify-content:center;padding:6vh 8vw;max-width:1200px;margin:0 auto}
+  .slide.active{display:flex}
+  .kicker{font:600 14px var(--mono);color:var(--acc);letter-spacing:.12em;
+    text-transform:uppercase;margin-bottom:1.2rem}
+  h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.15;letter-spacing:-.02em}
+  h2{font-size:clamp(1.5rem,3.4vw,2.4rem);margin-bottom:1.6rem;letter-spacing:-.01em}
+  p,li{font-size:clamp(1rem,1.7vw,1.3rem);line-height:1.65;color:#c9d1d9}
+  .lead{font-size:clamp(1.1rem,2vw,1.5rem);color:var(--fg);line-height:1.55}
+  .sub{color:var(--dim);font-size:clamp(.9rem,1.4vw,1.05rem)}
+  ul{margin:.6rem 0 .6rem 1.2rem} li{margin:.45rem 0}
+  .grid{display:grid;gap:1rem} .g2{grid-template-columns:1fr 1fr}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .card{background:#161b22;border:1px solid var(--line);border-radius:10px;padding:1.2rem 1.4rem}
+  .card h3{font:600 1.05rem var(--mono);color:var(--acc);margin-bottom:.5rem}
+  .metric{font:700 clamp(1.8rem,4vw,3rem) var(--mono);color:var(--acc2)}
+  .metric.bad{color:var(--red)} .metric.warn{color:var(--warn)}
+  .tag{display:inline-block;font:600 .8rem var(--mono);padding:.25rem .6rem;
+    border-radius:20px;border:1px solid var(--line);margin:.2rem .3rem .2rem 0}
+  .tag.ok{color:var(--acc2);border-color:#2ea04355} .tag.no{color:var(--red);border-color:#f8514955}
+  .tag.wait{color:var(--warn);border-color:#d2992255}
+  code{font-family:var(--mono);font-size:.9em;background:#161b22;padding:.1em .4em;border-radius:4px;color:#79c0ff}
+  table{width:100%;border-collapse:collapse;font-size:clamp(.85rem,1.4vw,1.05rem);margin-top:.5rem}
+  th,td{text-align:left;padding:.6rem .8rem;border-bottom:1px solid var(--line)}
+  th{font-family:var(--mono);color:var(--dim);font-weight:600}
+  .bar{height:10px;border-radius:6px;background:#21262d;overflow:hidden;margin-top:.4rem}
+  .bar>i{display:block;height:100%;background:var(--acc)}
+  .foot{position:absolute;bottom:3vh;left:8vw;right:8vw;display:flex;
+    justify-content:space-between;font:.8rem var(--mono);color:var(--dim)}
+  .num{position:absolute;top:3vh;right:6vw;font:700 2rem var(--mono);color:#21262d}
+  .flow{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;font-family:var(--mono)}
+  .flow .step{background:#161b22;border:1px solid var(--line);border-radius:8px;padding:.7rem 1rem}
+  .flow .arr{color:var(--acc)}
+  .pill{font:600 .85rem var(--mono);color:var(--dim)}
+</style>
+</head>
+<body>
+<div class="deck" id="deck">
+
+  <!-- 1 -->
+  <section class="slide active">
+    <div class="kicker">Bittensor Global Hackathon 2026 · Track 3</div>
+    <h1>把子网产出当<span style="color:var(--acc)">另类信号</span>，<br>用严格 PIT 验证它是真是假</h1>
+    <p class="lead" style="margin-top:1.4rem">一个可复现的 pipeline：Bittensor 链上 / 子网数据 → PIT 落盘 → 抗同质化筛选 → walk-forward 净值对照。</p>
+    <div class="foot"><span>github.com/ChengFoon0602 · 参赛延伸自 quant 研究框架</span><span>← / → 翻页 · 1–10 跳转</span></div>
+    <div class="num">01</div>
+  </section>
+
+  <!-- 2 -->
+  <section class="slide">
+    <div class="kicker">问题</div>
+    <h2>另类信号的两个老毛病</h2>
+    <div class="grid g2">
+      <div class="card"><h3>01 · 前瞻偏差</h3><p>用「今天的 API 响应」填历史日期，回测漂亮、实盘归零。数据落盘必须保留源时间戳，回测绝不越过 as-of。</p></div>
+      <div class="card"><h3>02 · 信号同质化</h3><p>一批因子其实是同一信息的换皮副本，相关性极高却都被当成「独立 alpha」。需要可审计的去重机制。</p></div>
+    </div>
+    <p class="lead" style="margin-top:1.4rem">Bittensor 子网提供去中心化、带激励的社媒 / 搜索数据 —— 天然的非常规信号源。缺的是一套把它们当因子来严格验证的工程。</p>
+    <div class="foot"><span>Bittensor Alt-Signals</span><span>02</span></div>
+    <div class="num">02</div>
+  </section>
+
+  <!-- 3 -->
+  <section class="slide">
+    <div class="kicker">做了什么</div>
+    <h2>一条命令跑通全链</h2>
+    <div class="flow">
+      <span class="step">数据源<br><span class="pill">Taoswap / RPC / SN13</span></span>
+      <span class="arr">→</span>
+      <span class="step">PIT 落盘<br><span class="pill">ts + provenance</span></span>
+      <span class="arr">→</span>
+      <span class="step">抗同质化<br><span class="pill">rank-IC + ρ 去重</span></span>
+      <span class="arr">→</span>
+      <span class="step">WF 回测<br><span class="pill">扩张窗 + 双边成本</span></span>
+      <span class="arr">→</span>
+      <span class="step">Dashboard<br><span class="pill">自包含 HTML</span></span>
+    </div>
+    <p style="margin-top:1.5rem"><code>PYTHONPATH=. python demo.py --netuid 13 --days 60</code></p>
+    <p class="sub" style="margin-top:.6rem">所有 adapter 输出同构 SignalRecord；密钥只走环境变量，git 内无 key。</p>
+    <div class="foot"><span>Bittensor Alt-Signals</span><span>03</span></div>
+    <div class="num">03</div>
+  </section>
+
+  <!-- 4 -->
+  <section class="slide">
+    <div class="kicker">数据层</div>
+    <h2>三类源，性质分得清</h2>
+    <table>
+      <tr><th>源</th><th>性质</th><th>状态</th><th>内容</th></tr>
+      <tr><td>Taoswap</td><td>链上经济数据</td><td><span class="tag ok">200 OK</span></td><td>alpha OHLCV / emission / metagraph</td></tr>
+      <tr><td>Bittensor RPC</td><td>链上治理数据</td><td><span class="tag ok">可达</span></td><td>质押 / 权重 / vtrust（block 序时间轴）</td></tr>
+      <tr><td>SN13 Macrocosmos</td><td>真子网产出（X/Reddit）</td><td><span class="tag wait">464 待接入</span></td><td>社媒发帖量 / 关键词信号</td></tr>
+    </table>
+    <p class="sub" style="margin-top:1.1rem">「关于子网的数据」（Taoswap/RPC）与「子网产出的服务」（SN13）严格区分 —— 前者是链上经济数据，后者才是子网推理产物，不在 pitch 里混为一谈。</p>
+    <div class="foot"><span>Bittensor Alt-Signals</span><span>04</span></div>
+    <div class="num">04</div>
+  </section>
+
+  <!-- 5 -->
+  <section class="slide">
+    <div class="kicker">PIT 纪律</div>
+    <h2>每个因子都带源时间戳</h2>
+    <ul>
+      <li><code>contract.parse_ts</code>：整数直读，ISO 日期按 UTC 零点解析 —— 无时间戳的信号不进因子库。</li>
+      <li><code>pit_store.read(name, as_of=T)</code>：只返回 <code>timestamp ≤ T</code> 的记录，回测严禁越过 as_of。</li>
+      <li>RPC 的 <code>last_update</code> 是 tempo 内偏移、不是绝对时间 → 改用 <code>updated_at_block</code> 作 block 序时间轴。</li>
+    </ul>
+    <div class="card" style="margin-top:1.2rem;border-color:#2ea04355">
+      <h3>实测落盘审计</h3>
+      <p class="pill">netuid 13 · 60 天 · <span style="color:var(--fg)">548 条 chain_data</span> · min_ts 1792022400 · max_ts 1797206400</p>
+    </div>
+    <div class="foot"><span>Bittensor Alt-Signals</span><span>05</span></div>
+    <div class="num">05</div>
+  </section>
+
+  <!-- 6 -->
+  <section class="slide">
+    <div class="kicker">方法创新</div>
+    <h2>抗同质化评分</h2>
+    <p>对每个候选因子：算它与次日收益的 Spearman 秩相关 IC，再对其余因子求最大秩相关 ρ<sub>max</sub>；ρ<sub>max</sub> 过高的副本直接剔除，只留「有 IC 且相对独立」的信号。</p>
+    <div class="grid g2" style="margin-top:1.3rem">
+      <div class="card"><h3>入选（4）</h3>
+        <span class="tag ok">alpha_in_pool</span><span class="tag ok">moving_price</span>
+        <span class="tag ok">top10_share</span><span class="tag ok">holders_count</span>
+      </div>
+      <div class="card"><h3>自检：副本被拒</h3>
+        <p>人为复制的 <code>copy_dup</code> 因子 ρ<sub>max</sub> = <span style="color:var(--red);font-family:var(--mono)">0.9886</span> → 剔除。同源换皮进不了因子库。</p>
+      </div>
+    </div>
+    <div class="foot"><span>Bittensor Alt-Signals</span><span>06</span></div>
+    <div class="num">06</div>
+  </section>
+
+  <!-- 7 -->
+  <section class="slide">
+    <div class="kicker">验证</div>
+    <h2>Walk-forward 净值对照</h2>
+    <div class="grid g3">
+      <div class="card"><div class="metric">+2.56%</div><p class="pill">策略总收益</p></div>
+      <div class="card"><div class="metric bad">−17.61%</div><p class="pill">基线（买入持有）</p></div>
+      <div class="card"><div class="metric">0.913</div><p class="pill">策略 Sharpe（基线 −3.303）</p></div>
+    </div>
+    <p class="sub" style="margin-top:1.3rem">54 个测试日 · 17 次换仓 · 双边成本 10 bps · 扩张窗训练（只用 t 之前的样本）· rank-IC 选因子、方向跟随 IC 符号。</p>
+    <div class="card" style="margin-top:1rem;border-color:#d2992255">
+      <p style="color:var(--warn)"><strong>口径声明</strong>：这是 60 天单子网演示，目的是证明 pipeline 能跑通并产出可审计对照，<strong>不是绩效结论</strong>。</p>
+    </div>
+    <div class="foot"><span>Bittensor Alt-Signals</span><span>07</span></div>
+    <div class="num">07</div>
+  </section>
+
+  <!-- 8 -->
+  <section class="slide">
+    <div class="kicker">诚实边界</div>
+    <h2>SN13 现状与子网使用</h2>
+    <p>目标是把 SN13 的 X/Reddit 社媒产出做成第二条、且与链上数据低相关的另类信号。当前 <code>OnDemandData</code> 端点返回 <strong style="color:var(--red)">HTTP 464</strong>（矿工网络临时不可用，官方列为可重试错误，非 key 问题）。</p>
+    <div class="grid g2" style="margin-top:1.2rem">
+      <div class="card"><h3>已做的</h3><p>指数退避 3 次；464/503/504 自动降级跳过；恢复后设 <code>MC_API</code> 即纳入，无需改代码。链上链路全程不受影响。</p></div>
+      <div class="card"><h3>不做的</h3><p>不伪造社媒数据、不用假响应填坑。pitch 如实标注「待接入」，不把降级写成已集成。</p></div>
+    </div>
+    <div class="foot"><span>Bittensor Alt-Signals</span><span>08</span></div>
+    <div class="num">08</div>
+  </section>
+
+  <!-- 9 -->
+  <section class="slide">
+    <div class="kicker">竞争优势</div>
+    <h2>为什么这不是又一个 dashboard</h2>
+    <div class="grid g2">
+      <div class="card"><h3>可审计</h3><p>PIT 时间戳 + provenance + 扩张窗 WF + 显式成本，每一步可复跑、可核对，不是截图成绩。</p></div>
+      <div class="card"><h3>抗 gaming</h3><p>抗同质化评分类比 anti-weight-copying：把「换皮副本」挡在因子库外，逼出真正独立的信息。</p></div>
+      <div class="card"><h3>可移植</h3><p>统一 SignalRecord 契约，新子网只需写一个 adapter；框架可直接迁移到中证 500 等量价研究。</p></div>
+      <div class="card"><h3>真子网叙事</h3><p>链上数据打底、SN13 社媒补位，跨市场、跨数据性质组合 —— 差异化于纯链上或纯社媒的参赛作品。</p></div>
+    </div>
+    <div class="foot"><span>Bittensor Alt-Signals</span><span>09</span></div>
+    <div class="num">09</div>
+  </section>
+
+  <!-- 10 -->
+  <section class="slide">
+    <div class="kicker">路线图</div>
+    <h2>接下来</h2>
+    <ul>
+      <li><strong>近期</strong>：SN13 恢复即纳入社媒信号；或接入 SN22 Desearch 补第二条子网产出（需 API key）。</li>
+      <li><strong>随后</strong>：多子网集成（评分 stamp：+3/+6/+8/+10），把链上 + 社媒低相关组合做成正式产品。</li>
+      <li><strong>交付</strong>：开源仓库 + 3 分钟 Demo 视频 + 本 Pitch，社区投票阶段开放复现。</li>
+    </ul>
+    <p class="lead" style="margin-top:1.6rem;color:var(--acc)">一条命令可复现 · 所有数字来自实测 · 不粉饰降级</p>
+    <div class="foot"><span>github.com/ChengFoon0602</span><span>10 · END</span></div>
+    <div class="num">10</div>
+  </section>
+
+</div>
+<script>
+  const slides=[...document.querySelectorAll('.slide')];
+  let i=0;
+  function show(n){i=(n+slides.length)%slides.length;slides.forEach((s,k)=>s.classList.toggle('active',k===i));}
+  document.addEventListener('keydown',e=>{
+    if(e.key==='ArrowRight'||e.key===' '||e.key==='PageDown'){e.preventDefault();show(i+1);}
+    else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();show(i-1);}
+    else if(e.key==='Home'){show(0);} else if(e.key==='End'){show(slides.length-1);}
+    else if(/^[1-9]$/.test(e.key)){show(parseInt(e.key)-1);}
+    else if(e.key==='0'){show(9);}
+  });
+</script>
+</body>
+</html>
