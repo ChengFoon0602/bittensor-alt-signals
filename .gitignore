@@ -1,0 +1,22 @@
+# 密钥与凭据（key 只走环境变量 MC_API，永不入仓）
+.env
+*.env
+secrets/
+*_key.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 数据落盘（可重建，不进仓；原始响应体积大）
+data/
+*.jsonl
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
