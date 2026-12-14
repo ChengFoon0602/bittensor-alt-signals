@@ -21,16 +21,19 @@ adapters/     # 各数据源 adapter，统一输出 SignalRecord
 pit_store.py  # 带源时间戳的因子落盘/读取/as-of 截断/审计
 demo.py       # 端到端 pipeline：拉取 → PIT 落盘 → 抗同质化评分
 validation/
-  diversity.py  # 秩相关 IC + 正交化残差 + rho_cut 去重
-signals/        # 因子化（D5）
-dashboard/      # 最小可视化（D7）
-data/factors/   # 落盘 jsonl（gitignore 大文件）
+  diversity.py    # 秩相关 IC + 正交化残差 + rho_cut 去重
+  walkforward.py  # walk-forward 净值对照（训练只用 t 之前样本 + 双边成本）
+dashboard/
+  build.py        # 生成自包含 HTML（内嵌 JSON + Canvas，零 CDN）
+  report.html     # 实测产物：策略 +2.56% vs 基线 -17.61%（54 测试日）
+data/factors/       # 落盘 jsonl（gitignore 大文件）
 ```
 
 ## 快速开始
 
 ```bash
 PYTHONPATH=. python demo.py --netuid 13 --days 30
+PYTHONPATH=. python dashboard/build.py --netuid 13 --days 60 --out dashboard/report.html
 # 可选：SN13 恢复且提供 key 后，社媒信号会被自动纳入
 export MC_API=<your-key>
 ```

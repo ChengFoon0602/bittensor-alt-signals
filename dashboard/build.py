@@ -1,0 +1,79 @@
+"""最小可视化：把 walk-forward 结果生成自包含 HTML（内嵌 JSON + Canvas，零外部依赖）。
+
+用法：python dashboard/build.py --out dashboard/report.html
+"""
+import argparse
+import json
+from pathlib import Path
+
+from validation.walkforward import prepare_dataset, run
+
+
+def build_html(result: dict, netuid: int) -> str:
+    payload = json.dumps(result, ensure_ascii=False)
+    m = result["metrics"]
+    st, base = m["strategy"], m["baseline"]
+    return f"""<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>Bittensor Alt-Signal — Walk-Forward Report</title>
+<style>
+  body {{ background:#0d1117; color:#c9d1d9; font-family:ui-monospace,Consolas,monospace;
+         margin:24px; max-width:960px }}
+  h1 {{ font-size:20px; color:#58a6ff }}
+  .sub {{ color:#8b949e; font-size:13px; margin-bottom:20px }}
+  table {{ border-collapse:collapse; width:100%; margin:16px 0 }}
+  th,td {{ border:1px solid #30363d; padding:8px 12px; text-align:right }}
+  th {{ color:#8b949e; font-weight:normal }}
+  td:first-child,th:first-child {{ text-align:left }}
+  .up {{ color:#3fb950 }} .down {{ color:#f85149 }}
+  canvas {{ background:#161b22; border:1px solid #30363d; border-radius:6px }}
+  .legend span {{ margin-right:20px; font-size:13px }}
+</style></head><body>
+<h1>Bittensor Alt-Signal · Walk-Forward 净值对照</h1>
+<div class="sub">netuid {netuid} · PIT 落盘 · walk-forward · 双边成本 {m['cost_bps']} bps · {len(result['test_dates'])} 个测试日</div>
+<table>
+<tr><th>指标</th><th>策略</th><th>基线(买入持有)</th></tr>
+<tr><td>总收益</td><td class="{'up' if st['total_return']>0 else 'down'}">{st['total_return']:+.2%}</td>
+    <td class="{'up' if base['total_return']>0 else 'down'}">{base['total_return']:+.2%}</td></tr>
+<tr><td>最大回撤</td><td>{st['max_dd']:.2%}</td><td>{base['max_dd']:.2%}</td></tr>
+<tr><td>Sharpe(年化)</td><td>{st['sharpe']:.3f}</td><td>{base['sharpe']:.3f}</td></tr>
+</table>
+<div class="sub">换仓次数 {m['trades']} · 因子 {', '.join(result['config']['factors'])}</div>
+<div class="legend"><span style="color:#58a6ff">━ 策略</span><span style="color:#8b949e">━ 基线</span></div>
+<canvas id="c" width="900" height="320"></canvas>
+<script>
+const R = {payload};
+const c = document.getElementById('c'), ctx = c.getContext('2d');
+const S = R.strategy, B = R.baseline, n = S.length;
+const all = S.concat(B), lo = Math.min(...all), hi = Math.max(...all);
+const pad = 20, W = c.width-pad*2, H = c.height-pad*2;
+const X = i => pad + i/(n-1)*W, Y = v => pad + (hi-v)/(hi-lo)*H;
+ctx.strokeStyle='#30363d'; ctx.beginPath();
+ctx.moveTo(pad,Y(1)); ctx.lineTo(pad+W,Y(1)); ctx.stroke();
+function line(arr,color) {{ ctx.strokeStyle=color; ctx.lineWidth=2; ctx.beginPath();
+  arr.forEach((v,i)=> i?ctx.lineTo(X(i),Y(v)):ctx.moveTo(X(i),Y(v))); ctx.stroke(); }}
+line(B,'#8b949e'); line(S,'#58a6ff');
+</script>
+</body></html>"""
+
+
+def main(netuid: int, days: int, out: str) -> None:
+    factors, target, ts = prepare_dataset(netuid, days)
+    result = run(factors, target, ts)
+    html = build_html(result, netuid)
+    p = Path(out)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(html, encoding="utf-8")
+    m = result["metrics"]
+    print(f"report: {p}")
+    print(f"strategy {m['strategy']['total_return']:+.2%} vs baseline {m['baseline']['total_return']:+.2%}, "
+          f"{len(result['test_dates'])} test days")
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--netuid", type=int, default=13)
+    ap.add_argument("--days", type=int, default=60)
+    ap.add_argument("--out", default="dashboard/report.html")
+    a = ap.parse_args()
+    main(a.netuid, a.days, a.out)
