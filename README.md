@@ -32,10 +32,13 @@ data/factors/       # 落盘 jsonl（gitignore 大文件）
 ## 快速开始
 
 ```bash
-PYTHONPATH=. python demo.py --netuid 13 --days 30
+PYTHONPATH=. python demo.py --netuid 13 --days 60
 PYTHONPATH=. python dashboard/build.py --netuid 13 --days 60 --out dashboard/report.html
 # 可选：SN13 恢复且提供 key 后，社媒信号会被自动纳入
 export MC_API=<your-key>
+```
+
+`demo.py` 一条命令跑通全链（拉取 → PIT 落盘 → 抗同质化评分 → SN13 降级 → WF 回测 → Dashboard 生成）。录屏分镜见 `docs/demo-recording-script.md`。
 ```
 
 输出示例（实测 2026-12-14）：落盘 278 条 chain_data、抗同质化评分从 9 个因子里选出
