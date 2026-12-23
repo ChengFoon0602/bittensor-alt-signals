@@ -6,10 +6,10 @@ Track 3 参赛项目：用 Bittensor 子网/链上数据做另类信号源，用
 
 | 源 | 性质 | 状态 | 备注 |
 |---|---|---|---|
-| SN13 Macrocosmos OnDemand | 真子网产出（X/Reddit 社媒） | 464 持续（SN13 矿工网络临时不可用，官方列为可重试错误） | key 有效则等恢复；401 才是 key 无效 |
+| ~~SN13 Macrocosmos OnDemand~~ | 真子网产出（X/Reddit 社媒） | 464 持续，**暂不纳入**（2026-12-23 决定放弃） | adapter 保留，恢复后再评估；当前演示不含 SN13 |
 | **SN22 Desearch X Search** | 真子网产出（X/Twitter 搜索索引） | **200 OK（已接入）** | `DESEARCH_API_KEY`（`Authorization: <key>`）；$0.15/1k posts；实测 14 天 501 帖 ≈ $0.079 |
 | **SN88 Investing88** | 真子网产出（去中心化 AUM 基金净值） | **200 OK（已接入，无需 key）** | `https://api.investing88.ai/pnl`（double-encoded JSON）；74 天 / 170 miners / asset 0(TAO/Alpha staking)+asset 1(US stocks)；聚合为 6 类 `inv_*` 因子 |
-| SN6 Numinous（经 Desearch `/numinous/forecasts`） | 预测市场事件概率 | 503 暂时不可用（2026-12-23 实测） | 接口已确认存在，恢复后可接入 |
+| ~~SN6 Numinous~~（经 Desearch `/numinous/forecasts`） | 预测市场事件概率 | 503 暂时不可用，**暂不纳入**（2026-12-23 决定放弃） | 恢复后再评估 |
 | Taoswap | 链上经济数据 | 200 OK | metagraph / alpha OHLCV / emission / weights，全免费无 key |
 | Bittensor RPC | 链上治理数据 | 端点可达 | metagraph 质押/权重，free；区块高度经 Taoswap `/blocks/` 映射为 Unix 秒 |
 
@@ -20,7 +20,7 @@ pyproject.toml  # 包元数据 + 依赖（numpy / requests）+ console script al
 contract.py   # 统一数据契约 SignalRecord + parse_ts（整数或 ISO 日期 → Unix 秒）
 adapters/     # 各数据源 adapter，统一输出 SignalRecord
   taoswap.py  # 链上经济数据（OHLCV / daily history / metagraph / block→timestamp）
-  sn13.py     # Macrocosmos 社媒（464 退避重试，恢复后需 MC_API）
+  sn13.py     # Macrocosmos 社媒（保留备用；464 暂不可用，演示不启用）
   desearch.py # Desearch SN22 X 搜索（按 UTC 日翻页聚合：x_posts / x_avg_engagement / x_verified_share）
   investing88.py # Investing88 SN88 基金净值（按 UTC 日聚合：inv_ret_med/breadth/mean/dispersion/miners）
   rpc.py      # Bittensor RPC metagraph（block 高度→Unix 秒，附 block 高度）
@@ -48,13 +48,11 @@ tests/              # pytest：PIT 截断 / 因果性 / 抗同质化 / RPC 时�
 pip install -e .            # 进入项目根目录后执行（或直接 PYTHONPATH=. 运行）
 alt-signals demo --netuid 13 --days 60     # 在线拉取 + 落盘 + 回测 + 生成 dashboard
 alt-signals demo --netuid 13 --offline     # 离线：只读 data/factors 中已有快照
-# 可选：SN13 恢复且提供 key 后，社媒信号会被自动纳入
-export MC_API=<your-key>
 # 可选：Desearch SN22 X 搜索（也可写入项目根目录 .env，已被 gitignore）
 export DESEARCH_API_KEY=<your-key>
 ```
 
-`demo.py` 第 4 步在有 `DESEARCH_API_KEY` 时抓取最近 14 天 X 帖子（`--x-query` / `--x-days` / `--x-pages` 可调），聚合为 3 个 SN22 因子写入 `data/factors/desearch_22.jsonl`；第 5 步从 Investing88 SN88 公开 API 拉取全资产净值序列并聚合为 `inv_*` 因子写入 `data/factors/investing_88.jsonl`（无需 key，可用 `--skip-inv` 跳过）。两者都按时间戳并入 walk-forward 候选池；无 key / 接口不可用时自动跳过，不影响其他链路。
+`demo.py` 第 3 步在有 `DESEARCH_API_KEY` 时抓取最近 14 天 X 帖子（`--x-query` / `--x-days` / `--x-pages` 可调），聚合为 3 个 SN22 因子写入 `data/factors/desearch_22.jsonl`；第 4 步从 Investing88 SN88 公开 API 拉取全资产净值序列并聚合为 `inv_*` 因子写入 `data/factors/investing_88.jsonl`（无需 key，可用 `--skip-inv` 跳过）。两者都按时间戳并入 walk-forward 候选池；无 key / 接口不可用时自动跳过，不影响其他链路。
 
 也可以不安装：
 ```bash
@@ -77,19 +75,18 @@ python -m validation.cross_section --n 20 --days 60
 ## 输出示例（实测 2026-12-23，netuid 13，60 天窗口，接入 SN22 + SN88 后）
 
 ```
-[1/6] PIT 落盘: data/factors/taoswap_13.jsonl  audit={"total": 548, ...}
-[2/6] 样本: 548 条记录 / 59 个日度收益
-[3/6] SN13 不可用（464），跳过；链上因子链完整
-[4/6] Desearch SN22 社媒: {'query': 'bittensor OR $TAO', 'days': 14, 'days_ok': 14, 'posts': 501, 'cost_usd': 0.07875, 'failed_days': []}
-[5/6] Investing88 SN88 基金净值因子: 440 条 -> data/factors/investing_88.jsonl
-[6/6] WF 抗同质化选择（逐日 train-only）: inv_ret_mean_a0=13d, inv_ret_mean_a1=8d, emission_value=7d, active_miners=5d, top10_share=5d, x_verified_share=4d, inv_breadth_a1=2d, inv_ret_med_a0=2d, inv_ret_disp=2d, inv_ret_med_a1=2d, x_avg_engagement=2d, holders_count=1d, inv_breadth_a0=1d
-[6/6] WF 回测 + Dashboard:
+[1/5] 离线读取 PIT 快照: taoswap_13 | 548 条 | fetched_at=1798014249
+[2/5] 样本: 548 条记录 / 59 个日度收益
+[3/5] Desearch SN22 离线快照: 42 条 | fetched_at=1798014537
+[4/5] Investing88 SN88 离线快照: 440 条 | fetched_at=1798016050
+[5/5] WF 抗同质化选择（逐日 train-only）: inv_ret_mean_a0=13d, inv_ret_mean_a1=8d, emission_value=7d, active_miners=5d, top10_share=5d, x_verified_share=4d, inv_breadth_a1=2d, inv_ret_med_a0=2d, inv_ret_disp=2d, inv_ret_med_a1=2d, x_avg_engagement=2d, holders_count=1d, inv_breadth_a0=1d
+[5/5] WF 回测 + Dashboard:
       策略 -8.17% vs 基线 -2.69% (54 测试日, 34 次换仓, 10.0bps)
       显著性（策略日收益符号翻转置换）: mean=-0.1028% t=-0.61 p=0.781 n=53
 ```
 
 - 落盘 548 条 chain_data；walk-forward 逐日只用 t 之前样本做 IC + 独立性（`rho_cut=0.9`）筛选，剔除同源副本；
-- SN13 端点 464 期间自动跳过，链上链路不受影响；
+- SN6 / SN13 端点暂不可用，已放弃纳入演示，链上 + SN22 + SN88 链路不受影响；
 - 该数字是 pipeline 演示，不是绩效承诺；置换检验 p=0.781，**不显著**（如实披露）；
 - Dashboard 增加逐日 train-only 因子 IC 表与候选因子相关性热图（样本内描述性）。
 

@@ -79,7 +79,7 @@
     <div class="kicker">做了什么</div>
     <h2>一条命令跑通全链</h2>
     <div class="flow">
-      <span class="step">数据源<br><span class="pill">Taoswap / RPC / SN13</span></span>
+      <span class="step">数据源<br><span class="pill">Taoswap / RPC / SN22 / SN88</span></span>
       <span class="arr">→</span>
       <span class="step">PIT 落盘<br><span class="pill">ts + provenance</span></span>
       <span class="arr">→</span>
@@ -98,16 +98,15 @@
   <!-- 4 -->
   <section class="slide">
     <div class="kicker">数据层</div>
-    <h2>五类源，性质分得清</h2>
+    <h2>四类源，性质分得清</h2>
     <table>
       <tr><th>源</th><th>性质</th><th>状态</th><th>内容</th></tr>
       <tr><td>Taoswap</td><td>链上经济数据</td><td><span class="tag ok">200 OK</span></td><td>alpha OHLCV / emission / metagraph</td></tr>
       <tr><td>Bittensor RPC</td><td>链上治理数据</td><td><span class="tag ok">可达</span></td><td>质押 / 权重 / vtrust（block 序时间轴）</td></tr>
       <tr><td>SN22 Desearch</td><td>真子网产出（X 搜索索引）</td><td><span class="tag ok">200 OK</span></td><td>x_posts / x_avg_engagement / x_verified_share</td></tr>
       <tr><td>SN88 Investing88</td><td>真子网产出（去中心化 AUM 基金净值）</td><td><span class="tag ok">200 OK（免 key）</span></td><td>inv_ret_med / breadth / mean / dispersion / miners</td></tr>
-      <tr><td>SN13 Macrocosmos</td><td>真子网产出（X/Reddit）</td><td><span class="tag wait">464 待接入</span></td><td>社媒发帖量 / 关键词信号</td></tr>
     </table>
-    <p class="sub" style="margin-top:1.1rem">「关于子网的数据」（Taoswap/RPC）与「子网产出的服务」（SN22 / SN88 / SN13）严格区分 —— 前者是链上经济数据，后者才是子网推理产物，不在 pitch 里混为一谈。</p>
+    <p class="sub" style="margin-top:1.1rem">「关于子网的数据」（Taoswap/RPC）与「子网产出的服务」（SN22 / SN88）严格区分 —— 前者是链上经济数据，后者才是子网推理产物，不在 pitch 里混为一谈。SN6/SN13 端点暂不可用，已放弃纳入本版演示。</p>
     <div class="foot"><span>Bittensor Alt-Signals</span><span>04</span></div>
     <div class="num">04</div>
   </section>
@@ -167,11 +166,11 @@
   <!-- 8 -->
   <section class="slide">
     <div class="kicker">诚实边界</div>
-    <h2>SN13 降级与已接入子网</h2>
-    <p>SN13 <code>OnDemandData</code> 仍返回 <strong style="color:var(--red)">HTTP 464</strong>（矿工网络临时不可用，官方列为可重试错误，非 key 问题）；已接入 <strong>SN22 Desearch</strong>（X 搜索，3 个 <code>x_*</code> 因子）与 <strong>SN88 Investing88</strong>（去中心化 AUM 基金净值，6 类 <code>inv_*</code> 因子，免 key）。</p>
+    <h2>两条已接入子网，如实取舍</h2>
+    <p>SN13 <code>OnDemandData</code> 持续返回 HTTP 464、SN6 返回 503，本版已明确放弃二者；凭 <strong>SN22 Desearch</strong>（X 搜索，3 个 <code>x_*</code> 因子）与 <strong>SN88 Investing88</strong>（去中心化 AUM 基金净值，6 类 <code>inv_*</code> 因子，免 key）构成两条真子网产出。</p>
     <div class="grid g2" style="margin-top:1.2rem">
       <div class="card"><h3>已做的</h3><p>SN22 / SN88 均按 PIT 落盘并入 WF 候选池；逐日 train-only 选择中 <code>inv_ret_mean_a0</code>（13d）、<code>x_verified_share</code>（4d）等均实际入选。</p></div>
-      <div class="card"><h3>不做的</h3><p>不伪造 SN13 数据、不用假响应填坑。pitch 如实标注 SN13「待接入」，不把降级写成已集成。</p></div>
+      <div class="card"><h3>不做的</h3><p>不伪造 SN6/SN13 数据、不用假响应填坑。放弃的源不进候选池，pitch 如实标注取舍，不把降级写成已集成。</p></div>
     </div>
     <div class="foot"><span>Bittensor Alt-Signals</span><span>08</span></div>
     <div class="num">08</div>
@@ -196,7 +195,7 @@
     <div class="kicker">路线图</div>
     <h2>接下来</h2>
     <ul>
-      <li><strong>已完成</strong>：SN22 Desearch（X 搜索）+ SN88 Investing88（基金净值）两条子网产出已接入并按 PIT 并入 WF 候选池；SN13 恢复即纳入，无需改代码。</li>
+      <li><strong>已完成</strong>：SN22 Desearch（X 搜索）+ SN88 Investing88（基金净值）两条子网产出已接入并按 PIT 并入 WF 候选池；SN6/SN13 已放弃，恢复后再评估。</li>
       <li><strong>随后</strong>：更多子网集成（评分 stamp：+3/+6/+8/+10）与第二个目标 netuid 的横截面验证，把多源低相关组合做成正式产品。</li>
       <li><strong>交付</strong>：开源仓库 + 3 分钟 Demo 视频 + 本 Pitch，社区投票阶段开放复现。</li>
     </ul>
