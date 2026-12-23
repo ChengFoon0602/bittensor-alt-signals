@@ -2,10 +2,15 @@
 
 公共端点无需 key；若未安装 bittensor SDK，退化为 HTTP 探测，
 因子化直接消费 Taoswap metagraph（同一链上数据的 REST 镜像）。
+
+PIT 时间轴：metagraph 的 last_update 是 tempo 内偏移，不是绝对时间；
+updated_at_block 是区块高度，也不是 Unix 秒。两者都不能直接当信号时间戳。
+这里用 block→timestamp 映射（传入 block_times，或调 Taoswap /blocks/{block}/）
+统一到 Unix 秒；映射不可得时跳过该 neuron，绝不把区块高度伪装成时间。
 """
 from typing import Any
 
-from contract import SignalRecord, parse_ts
+from contract import SignalRecord
 
 # 公共 RPC（WebSocket，需要 bittensor SDK 才能解析）
 ENDPOINTS = {
@@ -21,21 +26,41 @@ def metagraph_via_sdk(netuid: int) -> Any:
     return sub.metagraph(netuid=netuid)
 
 
-def to_records(neurons: list[dict[str, Any]], netuid: int) -> list[SignalRecord]:
-    """把 metagraph neurons 转成质押/激励/信任因子，provenance = chain_data。"""
+def to_records(neurons: list[dict[str, Any]], netuid: int,
+               block_times: dict[int, int] | None = None) -> list[SignalRecord]:
+    """把 metagraph neurons 转成质押/激励/信任因子，provenance = chain_data。
+
+    时间戳 = updated_at_block 的区块时间（Unix 秒），detail 里保留区块高度。
+    """
+    from adapters import taoswap
+
+    resolved: dict[int, int] = dict(block_times or {})
+    blocks = []
+    for n in neurons:
+        b = n.get("updated_at_block") or n.get("last_update_block")
+        if b:
+            blocks.append(int(b))
+    for b in set(blocks):
+        if b in resolved:
+            continue
+        try:
+            resolved[b] = taoswap.block_timestamp(b)
+        except Exception:
+            pass
+
     out = []
     for n in neurons:
-        # metagraph 的 last_update 是 tempo 内偏移，不是绝对时间；
-        # 以 updated_at_block 作 block 序时间轴（PIT 用 block 高度，不用挂钟猜日期）。
-        ts = parse_ts(n.get("updated_at_block") or n.get("last_update_block"))
+        b = n.get("updated_at_block") or n.get("last_update_block")
+        ts = resolved.get(int(b)) if b else None
         if not ts:
             continue
+        detail = {"uid": n.get("uid"), "block": int(b)}
         out.append(SignalRecord(ts, netuid, "stake", float(n["stake"]),
-                                "chain_data", "bittensor_rpc", {"uid": n["uid"]}))
+                                "chain_data", "bittensor_rpc", detail))
         out.append(SignalRecord(ts, netuid, "incentive", float(n["incentive"]),
-                                "chain_data", "bittensor_rpc", {"uid": n["uid"]}))
+                                "chain_data", "bittensor_rpc", detail))
         out.append(SignalRecord(ts, netuid, "vtrust", float(n["vtrust"]),
-                                "chain_data", "bittensor_rpc", {"uid": n["uid"]}))
+                                "chain_data", "bittensor_rpc", detail))
     return out
 
 

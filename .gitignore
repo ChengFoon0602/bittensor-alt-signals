@@ -14,6 +14,7 @@ venv/
 # 数据落盘（可重建，不进仓；原始响应体积大）
 data/
 *.jsonl
+!tests/fixtures/*.jsonl
 
 # 编辑器 / 系统
 .vscode/

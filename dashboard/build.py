@@ -1,5 +1,6 @@
 """最小可视化：把 walk-forward 结果生成自包含 HTML（内嵌 JSON + Canvas，零外部依赖）。
 
+回测数据来自 pit_store 快照（先跑 demo.py 落盘）。
 用法：python dashboard/build.py --out dashboard/report.html
 """
 import argparse
@@ -13,6 +14,11 @@ def build_html(result: dict, netuid: int) -> str:
     payload = json.dumps(result, ensure_ascii=False)
     m = result["metrics"]
     st, base = m["strategy"], m["baseline"]
+    sel = result.get("selection_counts") or {}
+    sel_html = ("<div class=\"sub\">逐日 train-only 选因子: "
+                + " · ".join(f"{k} {v}d" for k, v in
+                             sorted(sel.items(), key=lambda kv: -kv[1]))
+                + "</div>") if sel else ""
     return f"""<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <title>Bittensor Alt-Signal — Walk-Forward Report</title>
@@ -38,7 +44,8 @@ def build_html(result: dict, netuid: int) -> str:
 <tr><td>最大回撤</td><td>{st['max_dd']:.2%}</td><td>{base['max_dd']:.2%}</td></tr>
 <tr><td>Sharpe(年化)</td><td>{st['sharpe']:.3f}</td><td>{base['sharpe']:.3f}</td></tr>
 </table>
-<div class="sub">换仓次数 {m['trades']} · 因子 {', '.join(result['config']['factors'])}</div>
+<div class="sub">换仓次数 {m['trades']} · 候选因子 {', '.join(result['config']['factors'])}</div>
+{sel_html}
 <div class="legend"><span style="color:#58a6ff">━ 策略</span><span style="color:#8b949e">━ 基线</span></div>
 <canvas id="c" width="900" height="320"></canvas>
 <script>

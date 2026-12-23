@@ -22,8 +22,16 @@ def orthogonalize(x: np.ndarray, basis: np.ndarray) -> np.ndarray:
 
 
 def score(candidates: dict[str, list[SignalRecord]],
-          target: dict[int, float], rho_cut: float = 0.7) -> dict:
-    """按 timestamp 对齐 → 计算 IC → 逐个检查与已入选因子的相关性。"""
+          target: dict[int, float], rho_cut: float = 0.7,
+          as_of: int | None = None) -> dict:
+    """按 timestamp 对齐 → 计算 IC → 逐个检查与已入选因子的相关性。
+
+    注意：默认使用全部样本，是描述性统计，不能当交易信号选择依据。
+    用于回测/报告时必须传 as_of（只用 as_of 及以前的数据），或改用
+    validation.walkforward.run 内置的逐日 train-only 选择，否则会产生前视偏差。
+    """
+    candidates = {name: [r for r in rs if as_of is None or r.timestamp <= as_of]
+                  for name, rs in candidates.items()}
     timestamps = sorted(set.intersection(*(set(r.timestamp for r in rs)
                                            for rs in candidates.values())))
     aligned = {name: np.array([next(r.value for r in rs if r.timestamp == t)

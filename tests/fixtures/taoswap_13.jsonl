@@ -1,0 +1,548 @@
+{"timestamp": 1792800000, "netuid": 13, "factor_name": "active_miners", "value": 238.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1792800000, "netuid": 13, "factor_name": "tao_in_pool", "value": 17083.020766011, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1792800000, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4179505.97681869, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1792800000, "netuid": 13, "factor_name": "moving_price", "value": 0.0041313269175589085, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1792800000, "netuid": 13, "factor_name": "emission_value", "value": 2.376e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1792800000, "netuid": 13, "factor_name": "adr", "value": 0.3312934926723772, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1792800000, "netuid": 13, "factor_name": "top10_share", "value": 0.5580956282473931, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1792800000, "netuid": 13, "factor_name": "holders_count", "value": 2031.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1792886400, "netuid": 13, "factor_name": "alpha_close", "value": 0.004083639, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 10.402653658000002}}
+{"timestamp": 1792886400, "netuid": 13, "factor_name": "active_miners", "value": 237.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1792886400, "netuid": 13, "factor_name": "tao_in_pool", "value": 17075.322498761, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1792886400, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4181398.652800723, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1792886400, "netuid": 13, "factor_name": "moving_price", "value": 0.00409019342623651, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1792886400, "netuid": 13, "factor_name": "emission_value", "value": 2.233e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1792886400, "netuid": 13, "factor_name": "adr", "value": 0.33179953240491544, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1792886400, "netuid": 13, "factor_name": "top10_share", "value": 0.558362978021788, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1792886400, "netuid": 13, "factor_name": "holders_count", "value": 2032.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1792972800, "netuid": 13, "factor_name": "alpha_close", "value": 0.004083346, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 16.207587214}}
+{"timestamp": 1792972800, "netuid": 13, "factor_name": "active_miners", "value": 242.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1792972800, "netuid": 13, "factor_name": "tao_in_pool", "value": 17074.727341403, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1792972800, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4181552.780456742, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1792972800, "netuid": 13, "factor_name": "moving_price", "value": 0.0040841682348400354, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1792972800, "netuid": 13, "factor_name": "emission_value", "value": 2.304e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1792972800, "netuid": 13, "factor_name": "adr", "value": 0.33286230175490283, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1792972800, "netuid": 13, "factor_name": "top10_share", "value": 0.5579758829907411, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1792972800, "netuid": 13, "factor_name": "holders_count", "value": 2027.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793059200, "netuid": 13, "factor_name": "alpha_close", "value": 0.004079246, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 12.551828165}}
+{"timestamp": 1793059200, "netuid": 13, "factor_name": "active_miners", "value": 237.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793059200, "netuid": 13, "factor_name": "tao_in_pool", "value": 17066.170730936, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793059200, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4183657.535105676, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793059200, "netuid": 13, "factor_name": "moving_price", "value": 0.004081034101545811, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793059200, "netuid": 13, "factor_name": "emission_value", "value": 2.418e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793059200, "netuid": 13, "factor_name": "adr", "value": 0.33327409699350735, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793059200, "netuid": 13, "factor_name": "top10_share", "value": 0.5646826838844509, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793059200, "netuid": 13, "factor_name": "holders_count", "value": 2024.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793145600, "netuid": 13, "factor_name": "alpha_close", "value": 0.004083657, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 19.549658801999996}}
+{"timestamp": 1793145600, "netuid": 13, "factor_name": "active_miners", "value": 234.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793145600, "netuid": 13, "factor_name": "tao_in_pool", "value": 17075.411619909, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793145600, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4181401.838890583, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793145600, "netuid": 13, "factor_name": "moving_price", "value": 0.004082844126969576, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793145600, "netuid": 13, "factor_name": "emission_value", "value": 2.313e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793145600, "netuid": 13, "factor_name": "adr", "value": 0.33509992513746845, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793145600, "netuid": 13, "factor_name": "top10_share", "value": 0.5633494092666035, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793145600, "netuid": 13, "factor_name": "holders_count", "value": 2024.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793232000, "netuid": 13, "factor_name": "alpha_close", "value": 0.004119443, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 3202.0812830479995}}
+{"timestamp": 1793232000, "netuid": 13, "factor_name": "active_miners", "value": 238.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793232000, "netuid": 13, "factor_name": "tao_in_pool", "value": 17150.084060532, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793232000, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4163203.956443118, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793232000, "netuid": 13, "factor_name": "moving_price", "value": 0.004105029162019491, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793232000, "netuid": 13, "factor_name": "emission_value", "value": 2.404e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793232000, "netuid": 13, "factor_name": "adr", "value": 0.34205013269331447, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793232000, "netuid": 13, "factor_name": "top10_share", "value": 0.5559115843543161, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793232000, "netuid": 13, "factor_name": "holders_count", "value": 2024.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793318400, "netuid": 13, "factor_name": "alpha_close", "value": 0.004119675, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 37.763258373000006}}
+{"timestamp": 1793318400, "netuid": 13, "factor_name": "active_miners", "value": 240.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793318400, "netuid": 13, "factor_name": "tao_in_pool", "value": 17150.584103949, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793318400, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4163091.366274385, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793318400, "netuid": 13, "factor_name": "moving_price", "value": 0.004114919574931264, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793318400, "netuid": 13, "factor_name": "emission_value", "value": 2.75e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793318400, "netuid": 13, "factor_name": "adr", "value": 0.34320219662954704, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793318400, "netuid": 13, "factor_name": "top10_share", "value": 0.555564028703074, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793318400, "netuid": 13, "factor_name": "holders_count", "value": 2026.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793404800, "netuid": 13, "factor_name": "alpha_close", "value": 0.004013914, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 286.90457927899996}}
+{"timestamp": 1793404800, "netuid": 13, "factor_name": "active_miners", "value": 241.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793404800, "netuid": 13, "factor_name": "tao_in_pool", "value": 16929.02668412, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793404800, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4217585.000973742, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793404800, "netuid": 13, "factor_name": "moving_price", "value": 0.004036687780171633, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793404800, "netuid": 13, "factor_name": "emission_value", "value": 2.498e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793404800, "netuid": 13, "factor_name": "adr", "value": 0.32692305015159245, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793404800, "netuid": 13, "factor_name": "top10_share", "value": 0.5385180579736315, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793404800, "netuid": 13, "factor_name": "holders_count", "value": 2023.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793491200, "netuid": 13, "factor_name": "alpha_close", "value": 0.004011457, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 7.412918403000001}}
+{"timestamp": 1793491200, "netuid": 13, "factor_name": "active_miners", "value": 238.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793491200, "netuid": 13, "factor_name": "tao_in_pool", "value": 16923.86272496, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793491200, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4218881.167348236, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793491200, "netuid": 13, "factor_name": "moving_price", "value": 0.004014697857201099, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793491200, "netuid": 13, "factor_name": "emission_value", "value": 2.652e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793491200, "netuid": 13, "factor_name": "adr", "value": 0.32759992659806286, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793491200, "netuid": 13, "factor_name": "top10_share", "value": 0.5387177158346894, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793491200, "netuid": 13, "factor_name": "holders_count", "value": 2020.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793577600, "netuid": 13, "factor_name": "alpha_close", "value": 0.003948319, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 136.56427116899997}}
+{"timestamp": 1793577600, "netuid": 13, "factor_name": "active_miners", "value": 240.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793577600, "netuid": 13, "factor_name": "tao_in_pool", "value": 16790.165847256, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793577600, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4252484.264022897, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793577600, "netuid": 13, "factor_name": "moving_price", "value": 0.003964459989219904, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793577600, "netuid": 13, "factor_name": "emission_value", "value": 2.584e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793577600, "netuid": 13, "factor_name": "adr", "value": 0.31817150341009043, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793577600, "netuid": 13, "factor_name": "top10_share", "value": 0.5507342245141864, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793577600, "netuid": 13, "factor_name": "holders_count", "value": 2016.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793664000, "netuid": 13, "factor_name": "alpha_close", "value": 0.003935707, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 29.092897535000006}}
+{"timestamp": 1793664000, "netuid": 13, "factor_name": "active_miners", "value": 235.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793664000, "netuid": 13, "factor_name": "tao_in_pool", "value": 16763.346662868, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793664000, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4259296.525538504, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793664000, "netuid": 13, "factor_name": "moving_price", "value": 0.003944974159821868, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793664000, "netuid": 13, "factor_name": "emission_value", "value": 2.331e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793664000, "netuid": 13, "factor_name": "adr", "value": 0.31713239888773553, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793664000, "netuid": 13, "factor_name": "top10_share", "value": 0.5530738173282723, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793664000, "netuid": 13, "factor_name": "holders_count", "value": 2016.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793750400, "netuid": 13, "factor_name": "alpha_close", "value": 0.003929272, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 151.37091784799998}}
+{"timestamp": 1793750400, "netuid": 13, "factor_name": "active_miners", "value": 235.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793750400, "netuid": 13, "factor_name": "tao_in_pool", "value": 16749.652972055, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793750400, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4262787.052198367, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793750400, "netuid": 13, "factor_name": "moving_price", "value": 0.003931995714083314, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793750400, "netuid": 13, "factor_name": "emission_value", "value": 2.185e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793750400, "netuid": 13, "factor_name": "adr", "value": 0.31713315438840384, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793750400, "netuid": 13, "factor_name": "top10_share", "value": 0.553904159225019, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793750400, "netuid": 13, "factor_name": "holders_count", "value": 2015.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793836800, "netuid": 13, "factor_name": "alpha_close", "value": 0.003926915, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 37.449100698}}
+{"timestamp": 1793836800, "netuid": 13, "factor_name": "active_miners", "value": 241.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793836800, "netuid": 13, "factor_name": "tao_in_pool", "value": 16744.644221543, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793836800, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4264070.255663687, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793836800, "netuid": 13, "factor_name": "moving_price", "value": 0.003929096972569823, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793836800, "netuid": 13, "factor_name": "emission_value", "value": 2.185e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793836800, "netuid": 13, "factor_name": "adr", "value": 0.3178130165880648, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793836800, "netuid": 13, "factor_name": "top10_share", "value": 0.541781341170651, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793836800, "netuid": 13, "factor_name": "holders_count", "value": 2016.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793923200, "netuid": 13, "factor_name": "alpha_close", "value": 0.003918732, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 19.703468680000004}}
+{"timestamp": 1793923200, "netuid": 13, "factor_name": "active_miners", "value": 240.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793923200, "netuid": 13, "factor_name": "tao_in_pool", "value": 16727.205398136, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793923200, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4268524.021564196, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793923200, "netuid": 13, "factor_name": "moving_price", "value": 0.003921473165974021, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793923200, "netuid": 13, "factor_name": "emission_value", "value": 2.171e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793923200, "netuid": 13, "factor_name": "adr", "value": 0.31752303166275914, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793923200, "netuid": 13, "factor_name": "top10_share", "value": 0.5410820631407373, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1793923200, "netuid": 13, "factor_name": "holders_count", "value": 2018.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794009600, "netuid": 13, "factor_name": "alpha_close", "value": 0.003917273, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 5.368612127999999}}
+{"timestamp": 1794009600, "netuid": 13, "factor_name": "active_miners", "value": 245.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794009600, "netuid": 13, "factor_name": "tao_in_pool", "value": 16724.106561901, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794009600, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4269322.752925093, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794009600, "netuid": 13, "factor_name": "moving_price", "value": 0.003917478723451495, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794009600, "netuid": 13, "factor_name": "emission_value", "value": 2.043e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794009600, "netuid": 13, "factor_name": "adr", "value": 0.31834971592379185, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794009600, "netuid": 13, "factor_name": "top10_share", "value": 0.5411237453910417, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794009600, "netuid": 13, "factor_name": "holders_count", "value": 2016.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794096000, "netuid": 13, "factor_name": "alpha_close", "value": 0.003911683, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 21.693791775}}
+{"timestamp": 1794096000, "netuid": 13, "factor_name": "active_miners", "value": 241.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794096000, "netuid": 13, "factor_name": "tao_in_pool", "value": 16712.184173715, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794096000, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4272376.316610475, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794096000, "netuid": 13, "factor_name": "moving_price", "value": 0.003914927830919623, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794096000, "netuid": 13, "factor_name": "emission_value", "value": 2.213e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794096000, "netuid": 13, "factor_name": "adr", "value": 0.31849476482671213, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794096000, "netuid": 13, "factor_name": "top10_share", "value": 0.5417107630645293, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794096000, "netuid": 13, "factor_name": "holders_count", "value": 2015.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794182400, "netuid": 13, "factor_name": "alpha_close", "value": 0.003907314, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 11.775676010000002}}
+{"timestamp": 1794182400, "netuid": 13, "factor_name": "active_miners", "value": 241.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794182400, "netuid": 13, "factor_name": "tao_in_pool", "value": 16702.863538026, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794182400, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4274768.549735657, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794182400, "netuid": 13, "factor_name": "moving_price", "value": 0.0039094442036002874, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794182400, "netuid": 13, "factor_name": "emission_value", "value": 2.227e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794182400, "netuid": 13, "factor_name": "adr", "value": 0.3188320825497587, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794182400, "netuid": 13, "factor_name": "top10_share", "value": 0.5425749309993343, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794182400, "netuid": 13, "factor_name": "holders_count", "value": 2014.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794268800, "netuid": 13, "factor_name": "alpha_close", "value": 0.003893094, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 32.77426318000001}}
+{"timestamp": 1794268800, "netuid": 13, "factor_name": "active_miners", "value": 240.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794268800, "netuid": 13, "factor_name": "tao_in_pool", "value": 16672.4585233, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794268800, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4282572.183657555, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794268800, "netuid": 13, "factor_name": "moving_price", "value": 0.0039014583453536034, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794268800, "netuid": 13, "factor_name": "emission_value", "value": 1.921e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794268800, "netuid": 13, "factor_name": "adr", "value": 0.3175113367574218, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794268800, "netuid": 13, "factor_name": "top10_share", "value": 0.5456630273815912, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794268800, "netuid": 13, "factor_name": "holders_count", "value": 2013.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794355200, "netuid": 13, "factor_name": "alpha_close", "value": 0.003891976, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 4.189859997000001}}
+{"timestamp": 1794355200, "netuid": 13, "factor_name": "active_miners", "value": 242.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794355200, "netuid": 13, "factor_name": "tao_in_pool", "value": 16670.077491367, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794355200, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4283190.688542553, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794355200, "netuid": 13, "factor_name": "moving_price", "value": 0.0038932531606405973, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794355200, "netuid": 13, "factor_name": "emission_value", "value": 1.68e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794355200, "netuid": 13, "factor_name": "adr", "value": 0.31840892323828135, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794355200, "netuid": 13, "factor_name": "top10_share", "value": 0.5456972626217794, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794355200, "netuid": 13, "factor_name": "holders_count", "value": 2012.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794441600, "netuid": 13, "factor_name": "alpha_close", "value": 0.003894477, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 60.116126437999995}}
+{"timestamp": 1794441600, "netuid": 13, "factor_name": "active_miners", "value": 241.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794441600, "netuid": 13, "factor_name": "tao_in_pool", "value": 16675.442985136, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794441600, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4281817.870227435, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794441600, "netuid": 13, "factor_name": "moving_price", "value": 0.003887991653755307, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794441600, "netuid": 13, "factor_name": "emission_value", "value": 1.432e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794441600, "netuid": 13, "factor_name": "adr", "value": 0.31992892242164656, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794441600, "netuid": 13, "factor_name": "top10_share", "value": 0.5446704646571665, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794441600, "netuid": 13, "factor_name": "holders_count", "value": 2009.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794528000, "netuid": 13, "factor_name": "alpha_close", "value": 0.003884345, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 24.353990124}}
+{"timestamp": 1794528000, "netuid": 13, "factor_name": "active_miners", "value": 243.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794528000, "netuid": 13, "factor_name": "tao_in_pool", "value": 16653.74848766, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794528000, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4287401.899552033, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794528000, "netuid": 13, "factor_name": "moving_price", "value": 0.003889088286086917, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794528000, "netuid": 13, "factor_name": "emission_value", "value": 2.033e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794528000, "netuid": 13, "factor_name": "adr", "value": 0.3192857371585648, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794528000, "netuid": 13, "factor_name": "top10_share", "value": 0.5469282945630743, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794528000, "netuid": 13, "factor_name": "holders_count", "value": 2008.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794614400, "netuid": 13, "factor_name": "alpha_close", "value": 0.003863819, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 47.817151632}}
+{"timestamp": 1794614400, "netuid": 13, "factor_name": "active_miners", "value": 239.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794614400, "netuid": 13, "factor_name": "tao_in_pool", "value": 16609.702837715, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794614400, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4298777.99830699, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794614400, "netuid": 13, "factor_name": "moving_price", "value": 0.003878281218931079, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794614400, "netuid": 13, "factor_name": "emission_value", "value": 1.811e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794614400, "netuid": 13, "factor_name": "adr", "value": 0.31686695632419515, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794614400, "netuid": 13, "factor_name": "top10_share", "value": 0.5513478492067697, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794614400, "netuid": 13, "factor_name": "holders_count", "value": 2004.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794700800, "netuid": 13, "factor_name": "alpha_close", "value": 0.00386145, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 7.028487051999997}}
+{"timestamp": 1794700800, "netuid": 13, "factor_name": "active_miners", "value": 239.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794700800, "netuid": 13, "factor_name": "tao_in_pool", "value": 16604.623679268, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794700800, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4300099.835887144, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794700800, "netuid": 13, "factor_name": "moving_price", "value": 0.003863673657178879, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794700800, "netuid": 13, "factor_name": "emission_value", "value": 1.801e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794700800, "netuid": 13, "factor_name": "adr", "value": 0.317533349523491, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794700800, "netuid": 13, "factor_name": "top10_share", "value": 0.5514250167809231, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794700800, "netuid": 13, "factor_name": "holders_count", "value": 2002.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794787200, "netuid": 13, "factor_name": "alpha_close", "value": 0.003845344, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 36.759992787}}
+{"timestamp": 1794787200, "netuid": 13, "factor_name": "active_miners", "value": 243.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794787200, "netuid": 13, "factor_name": "tao_in_pool", "value": 16569.971617721, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794787200, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4309099.170511143, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794787200, "netuid": 13, "factor_name": "moving_price", "value": 0.003852022113278508, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794787200, "netuid": 13, "factor_name": "emission_value", "value": 1.886e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794787200, "netuid": 13, "factor_name": "adr", "value": 0.31585051903951566, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794787200, "netuid": 13, "factor_name": "top10_share", "value": 0.5444751375313499, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794787200, "netuid": 13, "factor_name": "holders_count", "value": 2003.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794873600, "netuid": 13, "factor_name": "alpha_close", "value": 0.003853602, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 1971.4220435749996}}
+{"timestamp": 1794873600, "netuid": 13, "factor_name": "active_miners", "value": 239.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794873600, "netuid": 13, "factor_name": "tao_in_pool", "value": 16587.767564288, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794873600, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4304483.636053322, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794873600, "netuid": 13, "factor_name": "moving_price", "value": 0.003846233244985342, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794873600, "netuid": 13, "factor_name": "emission_value", "value": 1.989e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794873600, "netuid": 13, "factor_name": "adr", "value": 0.31834415109807523, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794873600, "netuid": 13, "factor_name": "top10_share", "value": 0.5423906684200342, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794873600, "netuid": 13, "factor_name": "holders_count", "value": 2005.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794960000, "netuid": 13, "factor_name": "alpha_close", "value": 0.003815034, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 166.532475868}}
+{"timestamp": 1794960000, "netuid": 13, "factor_name": "active_miners", "value": 240.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794960000, "netuid": 13, "factor_name": "tao_in_pool", "value": 16504.565842112, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794960000, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4326190.649443444, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794960000, "netuid": 13, "factor_name": "moving_price", "value": 0.00382668967358768, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794960000, "netuid": 13, "factor_name": "emission_value", "value": 1.855e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794960000, "netuid": 13, "factor_name": "adr", "value": 0.3128128999567961, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794960000, "netuid": 13, "factor_name": "top10_share", "value": 0.5508927800395121, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1794960000, "netuid": 13, "factor_name": "holders_count", "value": 2002.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795046400, "netuid": 13, "factor_name": "alpha_close", "value": 0.004124378, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 1262.1561191459998}}
+{"timestamp": 1795046400, "netuid": 13, "factor_name": "active_miners", "value": 245.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795046400, "netuid": 13, "factor_name": "tao_in_pool", "value": 17160.681982912, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795046400, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4160792.049258449, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795046400, "netuid": 13, "factor_name": "moving_price", "value": 0.00398834771476686, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795046400, "netuid": 13, "factor_name": "emission_value", "value": 2.543e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795046400, "netuid": 13, "factor_name": "adr", "value": 0.3661608571869851, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795046400, "netuid": 13, "factor_name": "top10_share", "value": 0.5630860297299902, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795046400, "netuid": 13, "factor_name": "holders_count", "value": 2006.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795132800, "netuid": 13, "factor_name": "alpha_close", "value": 0.004092392, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 504.9285909310002}}
+{"timestamp": 1795132800, "netuid": 13, "factor_name": "active_miners", "value": 237.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795132800, "netuid": 13, "factor_name": "tao_in_pool", "value": 17094.026953828, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795132800, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4177025.476553046, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795132800, "netuid": 13, "factor_name": "moving_price", "value": 0.004092266084626317, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795132800, "netuid": 13, "factor_name": "emission_value", "value": 2.697e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795132800, "netuid": 13, "factor_name": "adr", "value": 0.362033036199559, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795132800, "netuid": 13, "factor_name": "top10_share", "value": 0.5685946554345842, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795132800, "netuid": 13, "factor_name": "holders_count", "value": 2015.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795219200, "netuid": 13, "factor_name": "alpha_close", "value": 0.00409747, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 127.59348676299999}}
+{"timestamp": 1795219200, "netuid": 13, "factor_name": "active_miners", "value": 242.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795219200, "netuid": 13, "factor_name": "tao_in_pool", "value": 17104.649490262, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795219200, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4174441.511676312, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795219200, "netuid": 13, "factor_name": "moving_price", "value": 0.004092034883797169, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795219200, "netuid": 13, "factor_name": "emission_value", "value": 3.217e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795219200, "netuid": 13, "factor_name": "adr", "value": 0.36405540343203197, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795219200, "netuid": 13, "factor_name": "top10_share", "value": 0.5672688919774344, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795219200, "netuid": 13, "factor_name": "holders_count", "value": 2014.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795305600, "netuid": 13, "factor_name": "alpha_close", "value": 0.004067609, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 75.250579775}}
+{"timestamp": 1795305600, "netuid": 13, "factor_name": "active_miners", "value": 242.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795305600, "netuid": 13, "factor_name": "tao_in_pool", "value": 17042.230154029, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795305600, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4189741.343850585, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795305600, "netuid": 13, "factor_name": "moving_price", "value": 0.004080029670149088, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795305600, "netuid": 13, "factor_name": "emission_value", "value": 2.834e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795305600, "netuid": 13, "factor_name": "adr", "value": 0.36025802223629894, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795305600, "netuid": 13, "factor_name": "top10_share", "value": 0.5725065323916796, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795305600, "netuid": 13, "factor_name": "holders_count", "value": 2014.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795392000, "netuid": 13, "factor_name": "alpha_close", "value": 0.003795552, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 1006.182519017}}
+{"timestamp": 1795392000, "netuid": 13, "factor_name": "active_miners", "value": 239.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795392000, "netuid": 13, "factor_name": "tao_in_pool", "value": 16462.481770872, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795392000, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4337308.034577521, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795392000, "netuid": 13, "factor_name": "moving_price", "value": 0.003939301706850529, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795392000, "netuid": 13, "factor_name": "emission_value", "value": 1.2859e-05, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795392000, "netuid": 13, "factor_name": "adr", "value": 0.31512776097927225, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795392000, "netuid": 13, "factor_name": "top10_share", "value": 0.537442130401423, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795392000, "netuid": 13, "factor_name": "holders_count", "value": 2013.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795478400, "netuid": 13, "factor_name": "alpha_close", "value": 0.003765345, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 75.36532810499997}}
+{"timestamp": 1795478400, "netuid": 13, "factor_name": "active_miners", "value": 241.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795478400, "netuid": 13, "factor_name": "tao_in_pool", "value": 16396.933866024, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795478400, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4354695.94692207, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795478400, "netuid": 13, "factor_name": "moving_price", "value": 0.0037934770807623863, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795478400, "netuid": 13, "factor_name": "emission_value", "value": 1.249e-05, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795478400, "netuid": 13, "factor_name": "adr", "value": 0.3110138570053328, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795478400, "netuid": 13, "factor_name": "top10_share", "value": 0.5440611443686074, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795478400, "netuid": 13, "factor_name": "holders_count", "value": 1994.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795564800, "netuid": 13, "factor_name": "alpha_close", "value": 0.003618825, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 328.41489083199997}}
+{"timestamp": 1795564800, "netuid": 13, "factor_name": "active_miners", "value": 243.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795564800, "netuid": 13, "factor_name": "tao_in_pool", "value": 16074.835235039, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795564800, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4442003.338630976, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795564800, "netuid": 13, "factor_name": "moving_price", "value": 0.0037265943828970194, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795564800, "netuid": 13, "factor_name": "emission_value", "value": 1.2318e-05, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795564800, "netuid": 13, "factor_name": "adr", "value": 0.2863515970667465, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795564800, "netuid": 13, "factor_name": "top10_share", "value": 0.5595437132512, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795564800, "netuid": 13, "factor_name": "holders_count", "value": 1991.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795651200, "netuid": 13, "factor_name": "alpha_close", "value": 0.003615199, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 9.140684422999998}}
+{"timestamp": 1795651200, "netuid": 13, "factor_name": "active_miners", "value": 236.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795651200, "netuid": 13, "factor_name": "tao_in_pool", "value": 16066.86051303, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795651200, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4444252.647940484, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795651200, "netuid": 13, "factor_name": "moving_price", "value": 0.00362956989556551, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795651200, "netuid": 13, "factor_name": "emission_value", "value": 1.0276e-05, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795651200, "netuid": 13, "factor_name": "adr", "value": 0.2868027155919007, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795651200, "netuid": 13, "factor_name": "top10_share", "value": 0.5646322034419002, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795651200, "netuid": 13, "factor_name": "holders_count", "value": 1988.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795737600, "netuid": 13, "factor_name": "alpha_close", "value": 0.003626973, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 234.70073766}}
+{"timestamp": 1795737600, "netuid": 13, "factor_name": "active_miners", "value": 237.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795737600, "netuid": 13, "factor_name": "tao_in_pool", "value": 16093.077453243, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795737600, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4437054.179577873, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795737600, "netuid": 13, "factor_name": "moving_price", "value": 0.0036325622349977493, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795737600, "netuid": 13, "factor_name": "emission_value", "value": 1.071e-05, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795737600, "netuid": 13, "factor_name": "adr", "value": 0.2899878982533607, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795737600, "netuid": 13, "factor_name": "top10_share", "value": 0.5609656342486743, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795737600, "netuid": 13, "factor_name": "holders_count", "value": 2003.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795824000, "netuid": 13, "factor_name": "alpha_close", "value": 0.003622865, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 9.924299744999999}}
+{"timestamp": 1795824000, "netuid": 13, "factor_name": "active_miners", "value": 241.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795824000, "netuid": 13, "factor_name": "tao_in_pool", "value": 16084.032792108, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795824000, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4439589.35123563, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795824000, "netuid": 13, "factor_name": "moving_price", "value": 0.003624136094003916, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795824000, "netuid": 13, "factor_name": "emission_value", "value": 9.792e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795824000, "netuid": 13, "factor_name": "adr", "value": 0.2903572063616526, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795824000, "netuid": 13, "factor_name": "top10_share", "value": 0.5619744180554436, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795824000, "netuid": 13, "factor_name": "holders_count", "value": 1997.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795910400, "netuid": 13, "factor_name": "alpha_close", "value": 0.003620078, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 7.326196358999999}}
+{"timestamp": 1795910400, "netuid": 13, "factor_name": "active_miners", "value": 238.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795910400, "netuid": 13, "factor_name": "tao_in_pool", "value": 16077.919209247, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795910400, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4441318.390108499, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795910400, "netuid": 13, "factor_name": "moving_price", "value": 0.0036207775119692087, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795910400, "netuid": 13, "factor_name": "emission_value", "value": 9.723e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795910400, "netuid": 13, "factor_name": "adr", "value": 0.2909696789764922, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795910400, "netuid": 13, "factor_name": "top10_share", "value": 0.5622305118506811, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795910400, "netuid": 13, "factor_name": "holders_count", "value": 1995.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795996800, "netuid": 13, "factor_name": "alpha_close", "value": 0.003565258, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 129.45826555200003}}
+{"timestamp": 1795996800, "netuid": 13, "factor_name": "active_miners", "value": 240.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795996800, "netuid": 13, "factor_name": "tao_in_pool", "value": 15955.783583277, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795996800, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4475351.139192136, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795996800, "netuid": 13, "factor_name": "moving_price", "value": 0.00360091426409781, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795996800, "netuid": 13, "factor_name": "emission_value", "value": 8.386e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795996800, "netuid": 13, "factor_name": "adr", "value": 0.28226033995936795, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795996800, "netuid": 13, "factor_name": "top10_share", "value": 0.5609694767617482, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1795996800, "netuid": 13, "factor_name": "holders_count", "value": 1991.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796083200, "netuid": 13, "factor_name": "alpha_close", "value": 0.003543149, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 50.43442185300001}}
+{"timestamp": 1796083200, "netuid": 13, "factor_name": "active_miners", "value": 241.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796083200, "netuid": 13, "factor_name": "tao_in_pool", "value": 15906.294049292, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796083200, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4489309.095891193, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796083200, "netuid": 13, "factor_name": "moving_price", "value": 0.0035556438378989697, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796083200, "netuid": 13, "factor_name": "emission_value", "value": 6.556e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796083200, "netuid": 13, "factor_name": "adr", "value": 0.2793641446479432, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796083200, "netuid": 13, "factor_name": "top10_share", "value": 0.5668883683219939, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796083200, "netuid": 13, "factor_name": "holders_count", "value": 1990.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796169600, "netuid": 13, "factor_name": "alpha_close", "value": 0.003540131, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 8.125153215}}
+{"timestamp": 1796169600, "netuid": 13, "factor_name": "active_miners", "value": 241.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796169600, "netuid": 13, "factor_name": "tao_in_pool", "value": 15899.574573206, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796169600, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4491238.106872606, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796169600, "netuid": 13, "factor_name": "moving_price", "value": 0.0035424528177827597, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796169600, "netuid": 13, "factor_name": "emission_value", "value": 8.492e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796169600, "netuid": 13, "factor_name": "adr", "value": 0.279903121551, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796169600, "netuid": 13, "factor_name": "top10_share", "value": 0.564727787454258, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796169600, "netuid": 13, "factor_name": "holders_count", "value": 1992.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796256000, "netuid": 13, "factor_name": "alpha_close", "value": 0.003542618, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 65.94241532500001}}
+{"timestamp": 1796256000, "netuid": 13, "factor_name": "active_miners", "value": 240.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796256000, "netuid": 13, "factor_name": "tao_in_pool", "value": 15905.219886954, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796256000, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4489679.149619002, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796256000, "netuid": 13, "factor_name": "moving_price", "value": 0.0035418099723756313, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796256000, "netuid": 13, "factor_name": "emission_value", "value": 9.042e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796256000, "netuid": 13, "factor_name": "adr", "value": 0.2814731628548117, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796256000, "netuid": 13, "factor_name": "top10_share", "value": 0.5640438913267226, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796256000, "netuid": 13, "factor_name": "holders_count", "value": 1989.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796342400, "netuid": 13, "factor_name": "alpha_close", "value": 0.003515568, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 65.06177486499999}}
+{"timestamp": 1796342400, "netuid": 13, "factor_name": "active_miners", "value": 240.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796342400, "netuid": 13, "factor_name": "tao_in_pool", "value": 15844.435928514, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796342400, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4506933.890182134, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796342400, "netuid": 13, "factor_name": "moving_price", "value": 0.003526991466060281, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796342400, "netuid": 13, "factor_name": "emission_value", "value": 6.884e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796342400, "netuid": 13, "factor_name": "adr", "value": 0.2776756607859249, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796342400, "netuid": 13, "factor_name": "top10_share", "value": 0.567071066417081, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796342400, "netuid": 13, "factor_name": "holders_count", "value": 1987.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796428800, "netuid": 13, "factor_name": "alpha_close", "value": 0.003510539, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 25.327387440000003}}
+{"timestamp": 1796428800, "netuid": 13, "factor_name": "active_miners", "value": 230.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796428800, "netuid": 13, "factor_name": "tao_in_pool", "value": 15833.144366882, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796428800, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4510174.817525524, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796428800, "netuid": 13, "factor_name": "moving_price", "value": 0.0035132518969476223, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796428800, "netuid": 13, "factor_name": "emission_value", "value": 6.704e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796428800, "netuid": 13, "factor_name": "adr", "value": 0.27784045823717657, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796428800, "netuid": 13, "factor_name": "top10_share", "value": 0.5680655562200272, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796428800, "netuid": 13, "factor_name": "holders_count", "value": 1987.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796515200, "netuid": 13, "factor_name": "alpha_close", "value": 0.003513983, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 13.457778726000003}}
+{"timestamp": 1796515200, "netuid": 13, "factor_name": "active_miners", "value": 234.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796515200, "netuid": 13, "factor_name": "tao_in_pool", "value": 15840.959020863, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796515200, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4507977.53636697, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796515200, "netuid": 13, "factor_name": "moving_price", "value": 0.003513262839987874, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796515200, "netuid": 13, "factor_name": "emission_value", "value": 6.433e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796515200, "netuid": 13, "factor_name": "adr", "value": 0.279542925154355, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796515200, "netuid": 13, "factor_name": "top10_share", "value": 0.5668597563040509, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796515200, "netuid": 13, "factor_name": "holders_count", "value": 1987.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796601600, "netuid": 13, "factor_name": "alpha_close", "value": 0.003504466, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 22.104097122000006}}
+{"timestamp": 1796601600, "netuid": 13, "factor_name": "active_miners", "value": 235.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796601600, "netuid": 13, "factor_name": "tao_in_pool", "value": 15819.543858926, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796601600, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4514109.766643162, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796601600, "netuid": 13, "factor_name": "moving_price", "value": 0.003508958499878645, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796601600, "netuid": 13, "factor_name": "emission_value", "value": 7.012e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796601600, "netuid": 13, "factor_name": "adr", "value": 0.2789128450344306, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796601600, "netuid": 13, "factor_name": "top10_share", "value": 0.5688742244898745, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796601600, "netuid": 13, "factor_name": "holders_count", "value": 1987.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796688000, "netuid": 13, "factor_name": "alpha_close", "value": 0.003504518, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 17.101740731}}
+{"timestamp": 1796688000, "netuid": 13, "factor_name": "active_miners", "value": 228.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796688000, "netuid": 13, "factor_name": "tao_in_pool", "value": 15819.704829044, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796688000, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4514088.62511485, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796688000, "netuid": 13, "factor_name": "moving_price", "value": 0.0035051072482019663, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796688000, "netuid": 13, "factor_name": "emission_value", "value": 6.581e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796688000, "netuid": 13, "factor_name": "adr", "value": 0.28003517629111574, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796688000, "netuid": 13, "factor_name": "top10_share", "value": 0.5695824070042422, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796688000, "netuid": 13, "factor_name": "holders_count", "value": 1982.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796774400, "netuid": 13, "factor_name": "alpha_close", "value": 0.003500039, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 13.314048092}}
+{"timestamp": 1796774400, "netuid": 13, "factor_name": "active_miners", "value": 240.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796774400, "netuid": 13, "factor_name": "tao_in_pool", "value": 15809.63806432, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796774400, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4516988.686467949, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796774400, "netuid": 13, "factor_name": "moving_price", "value": 0.003501206636428833, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796774400, "netuid": 13, "factor_name": "emission_value", "value": 4.945e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796774400, "netuid": 13, "factor_name": "adr", "value": 0.280319647563644, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796774400, "netuid": 13, "factor_name": "top10_share", "value": 0.5696650711823271, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796774400, "netuid": 13, "factor_name": "holders_count", "value": 1980.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796860800, "netuid": 13, "factor_name": "alpha_close", "value": 0.003492741, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 42.852998982}}
+{"timestamp": 1796860800, "netuid": 13, "factor_name": "active_miners", "value": 242.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796860800, "netuid": 13, "factor_name": "tao_in_pool", "value": 15793.179241294, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796860800, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4521714.603288513, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796860800, "netuid": 13, "factor_name": "moving_price", "value": 0.003496468299999833, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796860800, "netuid": 13, "factor_name": "emission_value", "value": 3.72e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796860800, "netuid": 13, "factor_name": "adr", "value": 0.28005694535255016, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796860800, "netuid": 13, "factor_name": "top10_share", "value": 0.5568024125006772, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796860800, "netuid": 13, "factor_name": "holders_count", "value": 1981.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796947200, "netuid": 13, "factor_name": "alpha_close", "value": 0.00343578, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 136.14503417299997}}
+{"timestamp": 1796947200, "netuid": 13, "factor_name": "active_miners", "value": 241.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796947200, "netuid": 13, "factor_name": "tao_in_pool", "value": 15663.894682001, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796947200, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4559050.066687535, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796947200, "netuid": 13, "factor_name": "moving_price", "value": 0.003466664580628276, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796947200, "netuid": 13, "factor_name": "emission_value", "value": 3.183e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796947200, "netuid": 13, "factor_name": "adr", "value": 0.2706376891574251, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796947200, "netuid": 13, "factor_name": "top10_share", "value": 0.5735623699754729, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1796947200, "netuid": 13, "factor_name": "holders_count", "value": 1978.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797033600, "netuid": 13, "factor_name": "alpha_close", "value": 0.003437122, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 8.513287046999999}}
+{"timestamp": 1797033600, "netuid": 13, "factor_name": "active_miners", "value": 244.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797033600, "netuid": 13, "factor_name": "tao_in_pool", "value": 15666.976835512, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797033600, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4558166.379264772, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797033600, "netuid": 13, "factor_name": "moving_price", "value": 0.0034398729912936687, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797033600, "netuid": 13, "factor_name": "emission_value", "value": 3.11e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797033600, "netuid": 13, "factor_name": "adr", "value": 0.2719565195188538, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797033600, "netuid": 13, "factor_name": "top10_share", "value": 0.5735796696999363, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797033600, "netuid": 13, "factor_name": "holders_count", "value": 1975.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797120000, "netuid": 13, "factor_name": "alpha_close", "value": 0.003430428, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 31.964758872}}
+{"timestamp": 1797120000, "netuid": 13, "factor_name": "active_miners", "value": 237.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797120000, "netuid": 13, "factor_name": "tao_in_pool", "value": 15651.735037838, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797120000, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4562618.536576866, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797120000, "netuid": 13, "factor_name": "moving_price", "value": 0.0034325176384299994, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797120000, "netuid": 13, "factor_name": "emission_value", "value": 3.083e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797120000, "netuid": 13, "factor_name": "adr", "value": 0.27178941813263086, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797120000, "netuid": 13, "factor_name": "top10_share", "value": 0.5727386874193281, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797120000, "netuid": 13, "factor_name": "holders_count", "value": 1970.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797206400, "netuid": 13, "factor_name": "alpha_close", "value": 0.003419614, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 25.130103352000006}}
+{"timestamp": 1797206400, "netuid": 13, "factor_name": "active_miners", "value": 234.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797206400, "netuid": 13, "factor_name": "tao_in_pool", "value": 15627.070607039, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797206400, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4569833.81420857, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797206400, "netuid": 13, "factor_name": "moving_price", "value": 0.0034254181664437056, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797206400, "netuid": 13, "factor_name": "emission_value", "value": 3.441e-06, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797206400, "netuid": 13, "factor_name": "adr", "value": 0.2708740972864393, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797206400, "netuid": 13, "factor_name": "top10_share", "value": 0.5755691387534345, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797206400, "netuid": 13, "factor_name": "holders_count", "value": 1969.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797292800, "netuid": 13, "factor_name": "alpha_close", "value": 0.003390886, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 84.71982122000001}}
+{"timestamp": 1797292800, "netuid": 13, "factor_name": "active_miners", "value": 236.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797292800, "netuid": 13, "factor_name": "tao_in_pool", "value": 15561.806829992, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797292800, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4589303.237238885, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797292800, "netuid": 13, "factor_name": "moving_price", "value": 0.0034030796959996223, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797292800, "netuid": 13, "factor_name": "emission_value", "value": 0.000273949, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797292800, "netuid": 13, "factor_name": "adr", "value": 0.2666039468622092, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797292800, "netuid": 13, "factor_name": "top10_share", "value": 0.5844330533666262, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797292800, "netuid": 13, "factor_name": "holders_count", "value": 1967.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797379200, "netuid": 13, "factor_name": "alpha_close", "value": 0.003367933, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 149.135095938}}
+{"timestamp": 1797379200, "netuid": 13, "factor_name": "active_miners", "value": 241.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797379200, "netuid": 13, "factor_name": "tao_in_pool", "value": 15484.958864926, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797379200, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4597762.915428807, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797379200, "netuid": 13, "factor_name": "moving_price", "value": 0.003382910741493106, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797379200, "netuid": 13, "factor_name": "emission_value", "value": 0.000289013, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797379200, "netuid": 13, "factor_name": "adr", "value": 0.2659659817074139, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797379200, "netuid": 13, "factor_name": "top10_share", "value": 0.5751276537253135, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797379200, "netuid": 13, "factor_name": "holders_count", "value": 1966.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797465600, "netuid": 13, "factor_name": "alpha_close", "value": 0.003334134, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 86.220492705}}
+{"timestamp": 1797465600, "netuid": 13, "factor_name": "active_miners", "value": 239.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797465600, "netuid": 13, "factor_name": "tao_in_pool", "value": 15369.202744839, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797465600, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4609653.409484147, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797465600, "netuid": 13, "factor_name": "moving_price", "value": 0.0033614702988415956, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797465600, "netuid": 13, "factor_name": "emission_value", "value": 0.000319542, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797465600, "netuid": 13, "factor_name": "adr", "value": 0.26340440139162025, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797465600, "netuid": 13, "factor_name": "top10_share", "value": 0.5813959514942313, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797465600, "netuid": 13, "factor_name": "holders_count", "value": 1959.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797552000, "netuid": 13, "factor_name": "alpha_close", "value": 0.003332109, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 70.08786778100001}}
+{"timestamp": 1797552000, "netuid": 13, "factor_name": "active_miners", "value": 244.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797552000, "netuid": 13, "factor_name": "tao_in_pool", "value": 15358.508821162, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797552000, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4609245.241756221, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797552000, "netuid": 13, "factor_name": "moving_price", "value": 0.003336024936288595, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797552000, "netuid": 13, "factor_name": "emission_value", "value": 0.000379869, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797552000, "netuid": 13, "factor_name": "adr", "value": 0.2642077154800421, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797552000, "netuid": 13, "factor_name": "top10_share", "value": 0.5814175211306698, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797552000, "netuid": 13, "factor_name": "holders_count", "value": 1956.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797638400, "netuid": 13, "factor_name": "alpha_close", "value": 0.003335322, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 182.50681461399998}}
+{"timestamp": 1797638400, "netuid": 13, "factor_name": "active_miners", "value": 238.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797638400, "netuid": 13, "factor_name": "tao_in_pool", "value": 15360.072879968, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797638400, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4605274.102936041, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797638400, "netuid": 13, "factor_name": "moving_price", "value": 0.0033344642724841833, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797638400, "netuid": 13, "factor_name": "emission_value", "value": 0.000326438, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797638400, "netuid": 13, "factor_name": "adr", "value": 0.2660263024655822, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797638400, "netuid": 13, "factor_name": "top10_share", "value": 0.5813913237677748, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797638400, "netuid": 13, "factor_name": "holders_count", "value": 1957.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797724800, "netuid": 13, "factor_name": "alpha_close", "value": 0.003322457, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 29.737054659000002}}
+{"timestamp": 1797724800, "netuid": 13, "factor_name": "active_miners", "value": 234.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797724800, "netuid": 13, "factor_name": "tao_in_pool", "value": 15324.430667174, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797724800, "netuid": 13, "factor_name": "alpha_in_pool", "value": 4612378.577968871, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797724800, "netuid": 13, "factor_name": "moving_price", "value": 0.003327168058604002, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797724800, "netuid": 13, "factor_name": "emission_value", "value": 0.000324437, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797724800, "netuid": 13, "factor_name": "adr", "value": 0.2647887746259551, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797724800, "netuid": 13, "factor_name": "top10_share", "value": 0.585294327408469, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797724800, "netuid": 13, "factor_name": "holders_count", "value": 1955.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797811200, "netuid": 13, "factor_name": "alpha_close", "value": 0.003979942, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 230.975708373}}
+{"timestamp": 1797811200, "netuid": 13, "factor_name": "active_miners", "value": 235.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797811200, "netuid": 13, "factor_name": "tao_in_pool", "value": 15287.67428015, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797811200, "netuid": 13, "factor_name": "alpha_in_pool", "value": 3841179.359434573, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797811200, "netuid": 13, "factor_name": "moving_price", "value": 0.003352866042405367, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797811200, "netuid": 13, "factor_name": "emission_value", "value": 0.000331413, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797811200, "netuid": 13, "factor_name": "adr", "value": 0.5195756288848439, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797811200, "netuid": 13, "factor_name": "top10_share", "value": 0.5682438708296451, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797811200, "netuid": 13, "factor_name": "holders_count", "value": 1954.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797897600, "netuid": 13, "factor_name": "alpha_close", "value": 0.004004035, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 856.5764604220002}}
+{"timestamp": 1797897600, "netuid": 13, "factor_name": "active_miners", "value": 236.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797897600, "netuid": 13, "factor_name": "tao_in_pool", "value": 15348.886521078, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797897600, "netuid": 13, "factor_name": "alpha_in_pool", "value": 3833354.340378054, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797897600, "netuid": 13, "factor_name": "moving_price", "value": 0.003925333498045802, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797897600, "netuid": 13, "factor_name": "emission_value", "value": 0.000656778, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797897600, "netuid": 13, "factor_name": "adr", "value": 0.5236731016181428, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797897600, "netuid": 13, "factor_name": "top10_share", "value": 0.5645753161769055, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797897600, "netuid": 13, "factor_name": "holders_count", "value": 1965.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797984000, "netuid": 13, "factor_name": "alpha_close", "value": 0.004010356, "provenance": "chain_data", "source": "taoswap", "detail": {"volume": 21.513454888000002}}
+{"timestamp": 1797984000, "netuid": 13, "factor_name": "active_miners", "value": 242.0, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797984000, "netuid": 13, "factor_name": "tao_in_pool", "value": 15359.747034115, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797984000, "netuid": 13, "factor_name": "alpha_in_pool", "value": 3830020.008472765, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797984000, "netuid": 13, "factor_name": "moving_price", "value": 0.0039610229432582855, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797984000, "netuid": 13, "factor_name": "emission_value", "value": 0.000666706, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797984000, "netuid": 13, "factor_name": "adr", "value": 0.5252567061496816, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797984000, "netuid": 13, "factor_name": "top10_share", "value": 0.5615975259694261, "provenance": "chain_data", "source": "taoswap", "detail": null}
+{"timestamp": 1797984000, "netuid": 13, "factor_name": "holders_count", "value": 2210.0, "provenance": "chain_data", "source": "taoswap", "detail": null}

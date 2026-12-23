@@ -2,13 +2,14 @@
 
 PIT 纪律：第 t 日的仓位只用第 t 日收盘可得的因子决定，赚取 t→t+1 的收益；
 训练只用 t 之前的样本，绝不越界。摩擦成本按每次换仓双边计，参数可调。
+回测只读 pit_store 里落盘的快照，不触发网络请求。
 """
 from collections import defaultdict
 from typing import Any
 
 import numpy as np
 
-from adapters import taoswap
+import pit_store
 from validation.diversity import pearson
 
 
@@ -19,59 +20,104 @@ def _rank(x: np.ndarray) -> np.ndarray:
     return ranks
 
 
-def prepare_dataset(netuid: int, days: int, momentum_lb: int = 3) -> tuple[dict, dict, list[int]]:
-    """返回 (factors, target, ts)；target[t] = close[t+1]/close[t]-1。"""
-    ohlcv = taoswap.alpha_ohlcv(netuid, days)
-    closes = {int(r["time"]): float(r["close"]) for r in ohlcv}
-    ts = sorted(closes)
-    target = {ts[i]: closes[ts[i + 1]] / closes[ts[i]] - 1.0 for i in range(len(ts) - 1)}
+def prepare_dataset(netuid: int, days: int | None = None, momentum_lb: int = 3,
+                    store_name: str | None = None) -> tuple[dict, dict, list[int]]:
+    """从 PIT store 读取已落盘快照，构造 (factors, target, ts)。
 
-    recs = taoswap.to_records(netuid, days)
+    target[t] = close[t+1]/close[t]-1；回测过程绝不回看未来。
+    days 为 None 时使用 store 中的全部样本；否则只取最近的 days 个交易日。
+    """
+    name = store_name or f"taoswap_{netuid}"
+    recs = pit_store.read(name)
+    if not recs:
+        raise FileNotFoundError(
+            f"PIT store 为空: {name}（先在线运行一次 demo.py 拉取并落盘）")
+
+    closes: dict[int, float] = {}
     factors: dict[str, dict[int, float]] = defaultdict(dict)
     for r in recs:
-        if r.factor_name != "alpha_close":  # 价格水平单独转动量
+        if r.factor_name == "alpha_close":
+            closes[r.timestamp] = r.value
+        else:
             factors[r.factor_name][r.timestamp] = r.value
+
+    ts = sorted(closes)
+    if days is not None and len(ts) > days:
+        ts = ts[-days:]
+    target = {ts[i]: closes[ts[i + 1]] / closes[ts[i]] - 1.0 for i in range(len(ts) - 1)}
     # 动量因子（PIT：close[t] 当日可得）
     for i in range(momentum_lb, len(ts)):
         factors[f"momentum_{momentum_lb}d"][ts[i]] = closes[ts[i]] / closes[ts[i - momentum_lb]] - 1.0
     return dict(factors), target, ts
 
 
+def _corr_on_common(fa: dict[int, float], fb: dict[int, float], train: list[int]) -> float:
+    common = [s for s in train if s in fa and s in fb]
+    if len(common) < 3:
+        return 0.0
+    a = np.array([fa[s] for s in common])
+    b = np.array([fb[s] for s in common])
+    return abs(pearson(a, b))
+
+
+def _pick_factors(factors: dict[str, dict[int, float]], target: dict[int, float],
+                  train: list[int], t: int, factor_names: list[str],
+                  min_train: int, rho_cut: float, topk: int) -> tuple[float, list[str]]:
+    """只用 t 之前的训练样本：秩相关 IC + 独立性筛选，返回 (score, selected)。"""
+    ics: dict[str, float] = {}
+    for f in factor_names:
+        if t not in factors[f]:
+            continue
+        pairs = [(factors[f][s], target[s]) for s in train if s in factors[f]]
+        if len(pairs) < min_train:
+            continue
+        xs = _rank(np.array([p[0] for p in pairs]))
+        ys = _rank(np.array([p[1] for p in pairs]))
+        ics[f] = pearson(xs, ys)
+    if not ics:
+        return 0.0, []
+
+    ordered = sorted(ics.items(), key=lambda kv: abs(kv[1]), reverse=True)
+    selected: list[str] = []
+    for f, _ in ordered:
+        if any(_corr_on_common(factors[f], factors[s], train) >= rho_cut for s in selected):
+            continue
+        selected.append(f)
+        if len(selected) >= topk:
+            break
+
+    score = 0.0
+    for f in selected:
+        arr = np.array([factors[f][s] for s in train if s in factors[f]])
+        mu, sd = arr.mean(), arr.std() or 1.0
+        z = (factors[f][t] - mu) / sd
+        score += float(np.sign(ics[f]) * z)
+    return score, selected
+
+
 def run(factors: dict[str, dict[int, float]], target: dict[int, float], ts: list[int],
-        min_train: int = 5, cost_bps: float = 10.0, topk: int = 1) -> dict[str, Any]:
-    """walk-forward 主循环。返回净值序列与绩效指标。"""
+        min_train: int = 5, cost_bps: float = 10.0, topk: int = 1,
+        rho_cut: float = 0.9) -> dict[str, Any]:
+    """walk-forward 主循环。返回净值序列、绩效指标与逐日选中的因子计数。"""
     usable = [t for t in ts if t in target]
-    factor_names = [f for f, vals in factors.items() if sum(1 for t in usable if t in vals) >= min_train + 3]
+    factor_names = [f for f, vals in factors.items()
+                    if sum(1 for t in usable if t in vals) >= min_train + 3]
 
     equity_strat = 1.0
     equity_base = 1.0
     prev_pos = 0
     strat_curve, base_curve, test_dates = [], [], []
     trades = 0
+    selection_counts: dict[str, int] = defaultdict(int)
 
     for t in usable:
         train = [s for s in usable if s < t]
         if len(train) < min_train:
             continue
-        # 训练期 rank IC
-        ic = {}
-        for f in factor_names:
-            pairs = [(factors[f][s], target[s]) for s in train if s in factors[f]]
-            if len(pairs) >= min_train:
-                xs = _rank(np.array([p[0] for p in pairs]))
-                ys = _rank(np.array([p[1] for p in pairs]))
-                ic[f] = pearson(xs, ys)
-        if not ic:
-            continue
-        # 取 |IC| 最大的 topk 个因子，方向随 IC 符号
-        ranked = sorted(ic.items(), key=lambda kv: abs(kv[1]), reverse=True)[:topk]
-        score = 0.0
-        for f, v in ranked:
-            if t in factors[f]:
-                arr = np.array([factors[f][s] for s in train if s in factors[f]])
-                mu, sd = arr.mean(), arr.std() or 1.0
-                z = (factors[f][t] - mu) / sd
-                score += np.sign(v) * z
+        score, selected = _pick_factors(factors, target, train, t, factor_names,
+                                        min_train, rho_cut, topk)
+        for f in selected:
+            selection_counts[f] += 1
         pos = 1 if score > 0 else 0
 
         # 换仓成本（双边，按 |Δposition| 计）
@@ -93,8 +139,9 @@ def run(factors: dict[str, dict[int, float]], target: dict[int, float], ts: list
         "strategy": strat_curve,
         "baseline": base_curve,
         "metrics": _metrics(strat_curve, base_curve, trades, cost_bps),
+        "selection_counts": dict(selection_counts),
         "config": {"min_train": min_train, "cost_bps": cost_bps, "topk": topk,
-                   "factors": factor_names},
+                   "rho_cut": rho_cut, "factors": factor_names},
     }
 
 
@@ -115,7 +162,8 @@ def _metrics(strat: list[float], base: list[float], trades: int, cost_bps: float
 
 if __name__ == "__main__":
     import json
-    f, t, ts = prepare_dataset(13, 60)
+    f, t, ts = prepare_dataset(13)
     res = run(f, t, ts, min_train=5, cost_bps=10.0)
     print(json.dumps(res["metrics"], indent=2))
     print("test_days:", len(res["test_dates"]))
+    print("selection:", json.dumps(res["selection_counts"]))

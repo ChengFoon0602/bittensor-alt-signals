@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bittensor-alt-signals"
+version = "0.1.0"
+description = "PIT-grounded alternative signals from Bittensor subnet and on-chain data"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "requests>=2.31",
+]
+
+[project.scripts]
+alt-signals = "demo:cli"
+
+[tool.setuptools]
+py-modules = ["contract", "pit_store", "demo"]
+
+[tool.setuptools.packages.find]
+include = ["adapters*", "validation*", "dashboard*"]
+namespaces = true
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
