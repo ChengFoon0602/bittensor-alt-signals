@@ -22,11 +22,13 @@ def _rank(x: np.ndarray) -> np.ndarray:
 
 
 def prepare_dataset(netuid: int, days: int | None = None, momentum_lb: int = 3,
-                    store_name: str | None = None) -> tuple[dict, dict, list[int]]:
+                    store_name: str | None = None,
+                    extra_stores: tuple[str, ...] = ("desearch_22",)) -> tuple[dict, dict, list[int]]:
     """从 PIT store 读取已落盘快照，构造 (factors, target, ts)。
 
     target[t] = close[t+1]/close[t]-1；回测过程绝不回看未来。
     days 为 None 时使用 store 中的全部样本；否则只取最近的 days 个交易日。
+    extra_stores 中的因子（如 SN22 Desearch 社媒因子）按时间戳对齐后并入候选池。
     """
     name = store_name or f"taoswap_{netuid}"
     recs = pit_store.read(name)
@@ -40,6 +42,12 @@ def prepare_dataset(netuid: int, days: int | None = None, momentum_lb: int = 3,
         if r.factor_name == "alpha_close":
             closes[r.timestamp] = r.value
         else:
+            factors[r.factor_name][r.timestamp] = r.value
+    existing = set(factors)
+    for extra_name in extra_stores:
+        for r in pit_store.read(extra_name):
+            if r.factor_name in existing:
+                continue
             factors[r.factor_name][r.timestamp] = r.value
 
     ts = sorted(closes)

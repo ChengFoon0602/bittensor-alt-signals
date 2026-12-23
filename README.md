@@ -7,6 +7,8 @@ Track 3 参赛项目：用 Bittensor 子网/链上数据做另类信号源，用
 | 源 | 性质 | 状态 | 备注 |
 |---|---|---|---|
 | SN13 Macrocosmos OnDemand | 真子网产出（X/Reddit 社媒） | 464 持续（SN13 矿工网络临时不可用，官方列为可重试错误） | key 有效则等恢复；401 才是 key 无效 |
+| **SN22 Desearch X Search** | 真子网产出（X/Twitter 搜索索引） | **200 OK（已接入）** | `DESEARCH_API_KEY`（`Authorization: <key>`）；$0.15/1k posts；实测 14 天 501 帖 ≈ $0.079 |
+| SN6 Numinous（经 Desearch `/numinous/forecasts`） | 预测市场事件概率 | 503 暂时不可用（2026-12-23 实测） | 接口已确认存在，恢复后可接入 |
 | Taoswap | 链上经济数据 | 200 OK | metagraph / alpha OHLCV / emission / weights，全免费无 key |
 | Bittensor RPC | 链上治理数据 | 端点可达 | metagraph 质押/权重，free；区块高度经 Taoswap `/blocks/` 映射为 Unix 秒 |
 
@@ -18,6 +20,7 @@ contract.py   # 统一数据契约 SignalRecord + parse_ts（整数或 ISO 日�
 adapters/     # 各数据源 adapter，统一输出 SignalRecord
   taoswap.py  # 链上经济数据（OHLCV / daily history / metagraph / block→timestamp）
   sn13.py     # Macrocosmos 社媒（464 退避重试，恢复后需 MC_API）
+  desearch.py # Desearch SN22 X 搜索（按 UTC 日翻页聚合：x_posts / x_avg_engagement / x_verified_share）
   rpc.py      # Bittensor RPC metagraph（block 高度→Unix 秒，附 block 高度）
 pit_store.py  # 带源时间戳的因子落盘/读取/as-of 截断/审计（含 fetched_at 侧车）
 demo.py       # 端到端 pipeline：拉取 → PIT 落盘 → WF 抗同质化选择 → Dashboard
@@ -45,7 +48,11 @@ alt-signals demo --netuid 13 --days 60     # 在线拉取 + 落盘 + 回测 + �
 alt-signals demo --netuid 13 --offline     # 离线：只读 data/factors 中已有快照
 # 可选：SN13 恢复且提供 key 后，社媒信号会被自动纳入
 export MC_API=<your-key>
+# 可选：Desearch SN22 X 搜索（也可写入项目根目录 .env，已被 gitignore）
+export DESEARCH_API_KEY=<your-key>
 ```
+
+`demo.py` 第 4 步在有 `DESEARCH_API_KEY` 时抓取最近 14 天 X 帖子（`--x-query` / `--x-days` / `--x-pages` 可调），聚合为 3 个 SN22 因子写入 `data/factors/desearch_22.jsonl`，并按时间戳并入 walk-forward 候选池；无 key 时自动跳过，不影响其他链路。
 
 也可以不安装：
 ```bash
@@ -68,12 +75,14 @@ python -m validation.cross_section --n 20 --days 60
 ## 输出示例（实测 2026-12-23，netuid 13，60 天窗口）
 
 ```
-[1/4] PIT 落盘: data/factors/taoswap_13.jsonl  audit={"total": 548, ...}
-[2/4] 样本: 548 条记录 / 59 个日度收益
-[3/4] WF 抗同质化选择（逐日 train-only）: active_miners=18d, top10_share=18d, emission_value=17d, holders_count=1d
-[3/4] WF 回测 + Dashboard:
-      策略 -4.09% vs 基线 -2.65% (54 测试日, 25 次换仓, 10.0bps)
-      显著性（策略日收益符号翻转置换）: mean=-0.0212% t=-0.13 p=0.994 n=53
+[1/5] PIT 落盘: data/factors/taoswap_13.jsonl  audit={"total": 548, ...}
+[2/5] 样本: 548 条记录 / 59 个日度收益
+[3/5] SN13 不可用（464），跳过；链上因子链完整
+[4/5] Desearch SN22 社媒: {'query': 'bittensor OR $TAO', 'days': 14, 'days_ok': 14, 'posts': 501, 'cost_usd': 0.07875, 'failed_days': []}
+[5/5] WF 抗同质化选择（逐日 train-only）: active_miners=18d, top10_share=18d, emission_value=11d, x_verified_share=4d, x_avg_engagement=2d, holders_count=1d
+[5/5] WF 回测 + Dashboard:
+      策略 -6.28% vs 基线 -2.69% (54 测试日, 27 次换仓, 10.0bps)
+      显著性（策略日收益符号翻转置换）: mean=-0.0645% t=-0.39 p=0.918 n=53
 ```
 
 - 落盘 548 条 chain_data；walk-forward 逐日只用 t 之前样本做 IC + 独立性（`rho_cut=0.9`）筛选，剔除同源副本；
