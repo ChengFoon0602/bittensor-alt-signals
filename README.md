@@ -24,8 +24,10 @@ demo.py       # 端到端 pipeline：拉取 → PIT 落盘 → WF 抗同质化�
 validation/
   diversity.py    # 秩相关 IC + 正交化残差 + rho_cut 去重（全样本工具，带 as_of 参数）
   walkforward.py  # walk-forward 净值对照（训练只用 t 之前样本 + 逐日 train-only 选因子 + 双边成本）
+  stats.py        # 符号翻转置换检验（策略日收益 t-stat / p-value）
+  cross_section.py # 多 netuid 横截面 IC（Spearman rank IC / ICIR / t / 置换 p）
 dashboard/
-  build.py        # 生成自包含 HTML（内嵌 JSON + Canvas，零 CDN）
+  build.py        # 生成自包含 HTML（净值曲线 + 因子 IC 表 + 相关性热图，零 CDN）
   report.html     # 实测产物
 docs/
   demo-recording-script.md  # 3 分钟录屏分镜
@@ -58,6 +60,11 @@ PYTHONPATH=. python demo.py --netuid 13 --days 60 --offline
 python -m pytest -q
 ```
 
+多 netuid 横截面验证（按 24h 成交量自动选活跃子网，也可 `--netuids 13,18,45` 指定）：
+```bash
+python -m validation.cross_section --n 20 --days 60
+```
+
 ## 输出示例（实测 2026-12-23，netuid 13，60 天窗口）
 
 ```
@@ -66,11 +73,13 @@ python -m pytest -q
 [3/4] WF 抗同质化选择（逐日 train-only）: active_miners=18d, top10_share=18d, emission_value=17d, holders_count=1d
 [3/4] WF 回测 + Dashboard:
       策略 -4.09% vs 基线 -2.65% (54 测试日, 25 次换仓, 10.0bps)
+      显著性（策略日收益符号翻转置换）: mean=-0.0212% t=-0.13 p=0.994 n=53
 ```
 
 - 落盘 548 条 chain_data；walk-forward 逐日只用 t 之前样本做 IC + 独立性（`rho_cut=0.9`）筛选，剔除同源副本；
 - SN13 端点 464 期间自动跳过，链上链路不受影响；
-- 该数字是 pipeline 演示，不是绩效承诺。
+- 该数字是 pipeline 演示，不是绩效承诺；置换检验 p=0.994，**不显著**（如实披露）；
+- Dashboard 增加逐日 train-only 因子 IC 表与候选因子相关性热图（样本内描述性）。
 
 ## PIT 红线
 

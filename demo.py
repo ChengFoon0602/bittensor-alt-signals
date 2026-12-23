@@ -66,6 +66,10 @@ def main(netuid: int, days: int, offline: bool = False, topk: int = 1) -> None:
     print("[3/4] WF 回测 + Dashboard:")
     print(f"      策略 {m['strategy']['total_return']:+.2%} vs 基线 {m['baseline']['total_return']:+.2%} "
           f"({len(result['test_dates'])} 测试日, {m['trades']} 次换仓, {m['cost_bps']}bps)")
+    sig = result.get("significance", {})
+    if sig:
+        print(f"      显著性（策略日收益符号翻转置换）: mean={sig['mean_daily']:+.4%} "
+              f"t={sig['t_stat']:+.2f} p={sig['p_value']:.3f} n={sig['n']}")
     out = Path(__file__).resolve().parent / "dashboard" / "report.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(build_html(result, netuid), encoding="utf-8")

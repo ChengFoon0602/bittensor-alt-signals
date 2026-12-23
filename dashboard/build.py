@@ -19,6 +19,12 @@ def build_html(result: dict, netuid: int) -> str:
                 + " · ".join(f"{k} {v}d" for k, v in
                              sorted(sel.items(), key=lambda kv: -kv[1]))
                 + "</div>") if sel else ""
+    sig = result.get("significance") or {}
+    sig_html = ("<div class=\"sub\">显著性（策略日收益符号翻转置换）: "
+                f"mean={sig.get('mean_daily', 0):+.4%} · t={sig.get('t_stat', 0):+.2f} · "
+                f"p={sig.get('p_value', 1):.3f} · n={sig.get('n', 0)}</div>") if sig else ""
+    fi_html = _ic_table(result.get("factor_ic") or {})
+    heat_html = _heatmap(result.get("corr") or {})
     return f"""<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <title>Bittensor Alt-Signal — Walk-Forward Report</title>
@@ -34,6 +40,10 @@ def build_html(result: dict, netuid: int) -> str:
   .up {{ color:#3fb950 }} .down {{ color:#f85149 }}
   canvas {{ background:#161b22; border:1px solid #30363d; border-radius:6px }}
   .legend span {{ margin-right:20px; font-size:13px }}
+  h2 {{ font-size:15px; color:#58a6ff; margin:22px 0 8px }}
+  table.mini td, table.mini th {{ padding:5px 8px; font-size:13px }}
+  table.heat td {{ padding:4px 5px; text-align:center; font-size:11px; color:#e6edf3 }}
+  table.heat th {{ padding:4px 6px; font-size:11px; text-align:center }}
 </style></head><body>
 <h1>Bittensor Alt-Signal · Walk-Forward 净值对照</h1>
 <div class="sub">netuid {netuid} · PIT 落盘 · walk-forward · 双边成本 {m['cost_bps']} bps · {len(result['test_dates'])} 个测试日</div>
@@ -46,6 +56,7 @@ def build_html(result: dict, netuid: int) -> str:
 </table>
 <div class="sub">换仓次数 {m['trades']} · 候选因子 {', '.join(result['config']['factors'])}</div>
 {sel_html}
+{sig_html}
 <div class="legend"><span style="color:#58a6ff">━ 策略</span><span style="color:#8b949e">━ 基线</span></div>
 <canvas id="c" width="900" height="320"></canvas>
 <script>
@@ -61,7 +72,41 @@ function line(arr,color) {{ ctx.strokeStyle=color; ctx.lineWidth=2; ctx.beginPat
   arr.forEach((v,i)=> i?ctx.lineTo(X(i),Y(v)):ctx.moveTo(X(i),Y(v))); ctx.stroke(); }}
 line(B,'#8b949e'); line(S,'#58a6ff');
 </script>
+<h2>因子 IC（train-only，逐日）</h2>
+{fi_html}
+<h2>候选因子相关性（样本内描述性）</h2>
+{heat_html}
 </body></html>"""
+
+
+def _ic_table(factor_ic: dict) -> str:
+    if not factor_ic:
+        return "<div class=\"sub\">无数据</div>"
+    rows = []
+    for f, d in sorted(factor_ic.items(), key=lambda kv: -kv[1]["selected_days"]):
+        rows.append(f"<tr><td>{f}</td><td>{d['mean_ic']:+.3f}</td><td>{d['icir']:+.2f}</td>"
+                    f"<td>{d['selected_days']}</td><td>{d['n_days']}</td></tr>")
+    return ("<table class=\"mini\"><tr><th>因子</th><th>平均 IC</th><th>ICIR</th>"
+            "<th>入选天数</th><th>样本天数</th></tr>" + "".join(rows) + "</table>")
+
+
+def _heatmap(corr: dict) -> str:
+    names = corr.get("names") or []
+    mat = corr.get("matrix") or []
+    if not names or not mat:
+        return "<div class=\"sub\">无数据</div>"
+
+    def cell(v: float) -> str:
+        a = min(1.0, abs(v))
+        color = f"rgba(248,81,73,{a:.2f})" if v > 0 else f"rgba(88,166,255,{a:.2f})"
+        return f'<td style="background:{color}" title="{v:+.2f}">{v:+.2f}</td>'
+
+    header = "<tr><th></th>" + "".join(f"<th>{n}</th>" for n in names) + "</tr>"
+    rows = []
+    for i, n in enumerate(names):
+        rows.append(f"<tr><th>{n}</th>"
+                    + "".join(cell(mat[i][j]) for j in range(len(names))) + "</tr>")
+    return f"<table class=\"heat\">{header}{''.join(rows)}</table>"
 
 
 def main(netuid: int, days: int, out: str) -> None:

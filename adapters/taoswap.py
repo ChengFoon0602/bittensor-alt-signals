@@ -46,6 +46,11 @@ def metagraph(netuid: int) -> dict[str, Any]:
     return _get(f"/metagraph/{netuid}/")
 
 
+def subnets(limit: int = 300) -> list[dict[str, Any]]:
+    """子网列表（含 24h 成交量等字段），用于构造横截面 universe。"""
+    return _get("/v2/subnets/", limit=limit)["results"]
+
+
 def block_timestamp(block: int) -> int:
     """把区块高度映射为 Unix 秒（PIT 时间轴），进程内缓存。"""
     if block not in BLOCK_TS:

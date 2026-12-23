@@ -11,6 +11,7 @@ import numpy as np
 
 import pit_store
 from validation.diversity import pearson
+from validation.stats import summarize_returns
 
 
 def _rank(x: np.ndarray) -> np.ndarray:
@@ -62,8 +63,8 @@ def _corr_on_common(fa: dict[int, float], fb: dict[int, float], train: list[int]
 
 def _pick_factors(factors: dict[str, dict[int, float]], target: dict[int, float],
                   train: list[int], t: int, factor_names: list[str],
-                  min_train: int, rho_cut: float, topk: int) -> tuple[float, list[str]]:
-    """只用 t 之前的训练样本：秩相关 IC + 独立性筛选，返回 (score, selected)。"""
+                  min_train: int, rho_cut: float, topk: int) -> tuple[float, list[str], dict[str, float]]:
+    """只用 t 之前的训练样本：秩相关 IC + 独立性筛选，返回 (score, selected, ics)。"""
     ics: dict[str, float] = {}
     for f in factor_names:
         if t not in factors[f]:
@@ -75,7 +76,7 @@ def _pick_factors(factors: dict[str, dict[int, float]], target: dict[int, float]
         ys = _rank(np.array([p[1] for p in pairs]))
         ics[f] = pearson(xs, ys)
     if not ics:
-        return 0.0, []
+        return 0.0, [], {}
 
     ordered = sorted(ics.items(), key=lambda kv: abs(kv[1]), reverse=True)
     selected: list[str] = []
@@ -92,7 +93,7 @@ def _pick_factors(factors: dict[str, dict[int, float]], target: dict[int, float]
         mu, sd = arr.mean(), arr.std() or 1.0
         z = (factors[f][t] - mu) / sd
         score += float(np.sign(ics[f]) * z)
-    return score, selected
+    return score, selected, ics
 
 
 def run(factors: dict[str, dict[int, float]], target: dict[int, float], ts: list[int],
@@ -109,13 +110,16 @@ def run(factors: dict[str, dict[int, float]], target: dict[int, float], ts: list
     strat_curve, base_curve, test_dates = [], [], []
     trades = 0
     selection_counts: dict[str, int] = defaultdict(int)
+    ic_by_factor: dict[str, list[float]] = defaultdict(list)
 
     for t in usable:
         train = [s for s in usable if s < t]
         if len(train) < min_train:
             continue
-        score, selected = _pick_factors(factors, target, train, t, factor_names,
-                                        min_train, rho_cut, topk)
+        score, selected, ics = _pick_factors(factors, target, train, t, factor_names,
+                                             min_train, rho_cut, topk)
+        for f, v in ics.items():
+            ic_by_factor[f].append(v)
         for f in selected:
             selection_counts[f] += 1
         pos = 1 if score > 0 else 0
@@ -134,15 +138,53 @@ def run(factors: dict[str, dict[int, float]], target: dict[int, float], ts: list
         strat_curve.append(round(equity_strat, 6))
         base_curve.append(round(equity_base, 6))
 
+    rets = []
+    if len(strat_curve) >= 2:
+        curve = np.array(strat_curve)
+        rets = np.diff(curve) / curve[:-1]
+
+    factor_ic: dict[str, dict[str, float]] = {}
+    for f, arr in ic_by_factor.items():
+        a = np.array(arr)
+        sd = float(a.std(ddof=1)) if len(a) > 1 else 0.0
+        factor_ic[f] = {
+            "mean_ic": round(float(a.mean()), 4),
+            "icir": round(float(a.mean()) / sd, 3) if sd > 0 else 0.0,
+            "selected_days": int(selection_counts.get(f, 0)),
+            "n_days": int(len(a)),
+        }
+    corr = _corr_matrix(factors, factor_names)
+
     return {
         "test_dates": test_dates,
         "strategy": strat_curve,
         "baseline": base_curve,
         "metrics": _metrics(strat_curve, base_curve, trades, cost_bps),
+        "significance": summarize_returns(rets),
         "selection_counts": dict(selection_counts),
+        "factor_ic": factor_ic,
+        "corr": corr,
         "config": {"min_train": min_train, "cost_bps": cost_bps, "topk": topk,
                    "rho_cut": rho_cut, "factors": factor_names},
     }
+
+
+def _corr_matrix(factors: dict[str, dict[int, float]], names: list[str]) -> dict:
+    """候选因子两两相关（描述性，样本内）。"""
+    matrix = []
+    for f1 in names:
+        row = []
+        for f2 in names:
+            common = sorted(set(factors[f1]) & set(factors[f2]))
+            if len(common) < 3:
+                rho = 0.0
+            else:
+                x = np.array([factors[f1][t] for t in common])
+                y = np.array([factors[f2][t] for t in common])
+                rho = pearson(x, y)
+            row.append(round(float(rho), 3))
+        matrix.append(row)
+    return {"names": names, "matrix": matrix}
 
 
 def _metrics(strat: list[float], base: list[float], trades: int, cost_bps: float) -> dict:
